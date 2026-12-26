@@ -22,11 +22,11 @@ Morphological data collection is increasingly important in a phylogenomic world,
 
 In the sample, a score of **0** for the basihyal of *Icelinus quadriseriatus* means **absent**. Follow that cell to the photograph of the cleared and stained specimen. Select any screenshot for the full-size view.
 
-| **Matrix** · Read the selected score and state definition | **Evidence** · Inspect the specimen record and image |
+| **Matrix** · Read the selected score and state definition | **Coding** · Score characters from a known specimen and compare taxa |
 | --- | --- |
-| [![Matrix with the basihyal score selected for Icelinus quadriseriatus](guide/images/matrix-score.png)](guide/images/matrix-score.png) | [![Evidence for the same cell, including a photograph of the gill arches](guide/images/evidence.png)](guide/images/evidence.png) |
-| **Tree** · See where characters change | **Atlas** · Arrange specimen images into a figure |
-| [![Cladogram with character changes numbered along its branches](guide/images/tree-optimization.png)](guide/images/tree-optimization.png) | [![Atlas showing four labeled anatomical panels and figure settings](guide/images/atlas.png)](guide/images/atlas.png) |
+| [![Matrix with the basihyal score selected for Icelinus quadriseriatus](guide/images/matrix-score.png)](guide/images/matrix-score.png) | [![Coding with Icelinus quadriseriatus, specimen SIO 63-731 assigned, and Leptocottus armatus as the comparison taxon](guide/images/coding.png)](guide/images/coding.png) |
+| **Evidence** · Inspect the specimen record and image | **Tree** · See where characters change |
+| [![Evidence for the same cell, including a photograph of the gill arches](guide/images/evidence.png)](guide/images/evidence.png) | [![Cladogram with character changes numbered along its branches](guide/images/tree-optimization.png)](guide/images/tree-optimization.png) |
 
 ## Cite Traits
 
