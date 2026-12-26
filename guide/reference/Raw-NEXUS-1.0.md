@@ -2,7 +2,7 @@
 
 [Traits README](../../README.md) · [User Guide](../Traits-User-Guide.md) · [Getting Started](../Traits-Getting-Started.md) · [Help](../Traits-Help.md)
 
-**Traits 2026.1 · Build 251** · **Raw NEXUS** · [Project format](Systematics-Project-1.0.md) · [Format history](Version-History.md) · [Traits on GitHub](https://github.com/fishphylogeny/traits-releases)
+**Traits 2026.1 · Build 252** · **Raw NEXUS** · [Project format](Systematics-Project-1.0.md) · [Format history](Version-History.md) · [Traits on GitHub](https://github.com/fishphylogeny/traits-releases)
 
 **On this page** · [Reading the inventory](#reading-the-inventory) · [What the files recover](#what-the-files-recover) · [Cross-platform example](#cross-platform-example)
 

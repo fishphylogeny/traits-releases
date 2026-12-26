@@ -2,7 +2,7 @@
 
 [Traits README](README.md) · [Getting Started](guide/Traits-Getting-Started.md) · [User Guide](guide/Traits-User-Guide.md) · [Help](guide/Traits-Help.md) · [Version history](VERSIONS.md)
 
-**Traits 2026.1, build 251, is awaiting its first release.** These steps apply once the download is available.
+**Traits 2026.1, build 252, is awaiting its first release.** These steps apply once the download is available.
 
 ## Check your Mac
 
@@ -30,6 +30,6 @@ For the **bundled example**, use IQ-TREE 3.1.4 for COI. For its small morphologi
 
 In the app, choose **Help → Traits User Guide**, **Getting Started**, or **Traits Help**. **Help → Traits on GitHub** opens this repository in your browser.
 
-To keep a separate copy, use **Code → Download ZIP** on the [repository page](https://github.com/fishphylogeny/traits-releases). Unzip the documentation, keep the `guide` folder together, and open `guide/index.html` in your browser. The text, screenshots, and local references work offline. Links to external publications and GitHub need an internet connection.
+For a separate copy, check the version and build in **Traits → About Traits**. Find that build in [Version history](https://github.com/fishphylogeny/traits-releases/blob/main/VERSIONS.md) and choose **Offline guide ZIP**. Unzip the documentation, keep the `guide` folder together, and open `guide/index.html` in your browser. The text, screenshots, and local references work offline. Links to external publications and GitHub need an internet connection.
 
 [Report a problem](guide/Traits-Help.md#what-to-include) · [Back to the Traits README](README.md)

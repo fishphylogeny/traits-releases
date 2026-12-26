@@ -4,7 +4,7 @@
 
 Score a morphological matrix, follow a character across a phylogeny, and see the specimen or publication behind a score. Traits keeps those connections in one local project.
 
-**2026.1 · Build 251** &nbsp; · &nbsp; **Apple silicon only** &nbsp; · &nbsp; **macOS 14 Sonoma or later**
+**2026.1 · Build 252** &nbsp; · &nbsp; **Apple silicon only** &nbsp; · &nbsp; **macOS 14 Sonoma or later**
 
 Intel Macs are unsupported.
 
@@ -12,7 +12,7 @@ Intel Macs are unsupported.
 
 > **First release pending.** The download link will work once the first verified ZIP is published.
 
-[Getting Started](guide/Traits-Getting-Started.md) · [User Guide](guide/Traits-User-Guide.md) · [Help](guide/Traits-Help.md) · [What’s new](CHANGELOG.md#traits-20261-build-251) · [Version history](VERSIONS.md) · [Cite Traits](#cite-traits)
+[Getting Started](guide/Traits-Getting-Started.md) · [User Guide](guide/Traits-User-Guide.md) · [Help](guide/Traits-Help.md) · [What’s new](CHANGELOG.md#traits-20261-build-252) · [Version history](VERSIONS.md) · [Cite Traits](#cite-traits)
 
 ## Why did we create Traits?
 

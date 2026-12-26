@@ -6,19 +6,17 @@ To reproduce an analysis, use the version and build in **Traits → About Traits
 
 ## First release
 
-### Traits 2026.1 (build 251)
+### Traits 2026.1 (build 252)
 
 | Item | Status |
 | --- | --- |
 | Availability | Pending qualification. No release or tag has been published. |
 | Release date | To be announced |
 | Requirements | Apple silicon only, macOS 14 Sonoma or later. Intel Macs are unsupported. |
-| Documentation | [Build 251 User Guide](https://github.com/fishphylogeny/traits-releases/blob/080fa1d26eebef6130cd08d9702e76789a813bfb/guide/Traits-User-Guide.md) · [What’s new](https://github.com/fishphylogeny/traits-releases/blob/080fa1d26eebef6130cd08d9702e76789a813bfb/CHANGELOG.md#traits-20261-build-251) · [Installation](https://github.com/fishphylogeny/traits-releases/blob/080fa1d26eebef6130cd08d9702e76789a813bfb/INSTALL.md) |
-| Planned tag | `v2026.1-build251` |
-| Planned release page | `https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build251` |
+| Documentation | [Build 252 User Guide](guide/Traits-User-Guide.md) · [What’s new](CHANGELOG.md#traits-20261-build-252) · [Installation](INSTALL.md) |
+| Planned tag | `v2026.1-build252` |
+| Planned release page | `https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build252` |
 | Application | `Traits-macOS-arm64.zip` · Size and SHA-256 pending verification of the final ZIP |
-
-This guide and the notes above are tied to the [build 251 documentation snapshot](https://github.com/fishphylogeny/traits-releases/tree/080fa1d26eebef6130cd08d9702e76789a813bfb). The links stay with this edition when a newer guide replaces it on the main page.
 
 ## Earlier versions
 

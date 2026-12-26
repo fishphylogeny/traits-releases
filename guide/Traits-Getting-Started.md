@@ -2,7 +2,7 @@
 
 [Traits README](../README.md) · [User Guide](Traits-User-Guide.md) · **Getting Started** · [Help](Traits-Help.md)
 
-**Traits 2026.1 · Build 251** · [Raw NEXUS](reference/Raw-NEXUS-1.0.md) · [Project format](reference/Systematics-Project-1.0.md) · [Format history](reference/Version-History.md) · [Traits on GitHub](https://github.com/fishphylogeny/traits-releases)
+**Traits 2026.1 · Build 252** · [Raw NEXUS](reference/Raw-NEXUS-1.0.md) · [Project format](reference/Systematics-Project-1.0.md) · [Format history](reference/Version-History.md) · [Traits on GitHub](https://github.com/fishphylogeny/traits-releases)
 
 **On this page** · [Start](#start) · [Bring in data](#bring-in-data) · [Score and document](#score-and-document) · [Check and analyze](#check-and-analyze)
 

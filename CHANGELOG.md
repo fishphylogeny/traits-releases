@@ -2,7 +2,7 @@
 
 [Traits README](README.md) · [Version history](VERSIONS.md) · [All releases](https://github.com/fishphylogeny/traits-releases/releases)
 
-## Traits 2026.1 (build 251)
+## Traits 2026.1 (build 252)
 
 **Initial release pending qualification.** The release date has not been set.
 
