@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Raw NEXUS recovery and interoperability 1.0.0 · Traits 2026.1 · Build 251</title><style>
+
+  /* Every color on this page comes from the Traits app icon:
+     background gradient #459598 to #024e5b, aqua tiles #bcf2ed to #6ec4c5,
+     orange tiles #ff9b63 to #eb5820. */
+  :root {
+    --teal-deep: #013a44;
+    --teal-core: #024e5b;
+    --teal-raised: #0a5b68;
+    --teal-line: #2a7781;
+    --teal-light: #459598;
+    --aqua: #6ec4c5;
+    --aqua-pale: #bcf2ed;
+    --ink: #eef8f7;
+    --ink-soft: #cbe6e4;
+    --orange: #ff9b63;
+    --orange-deep: #eb5820;
+    --measure: 46rem;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 1.25rem; }
+  body {
+    margin: 0;
+    background: var(--teal-core);
+    color: var(--ink);
+    font: 1rem/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--aqua-pale); text-underline-offset: 0.18em; }
+  a:hover { color: #ffffff; }
+  a:focus-visible, summary:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 3px; }
+
+  .layout { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); min-height: 100vh; }
+  nav.toc {
+    position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto;
+    padding: 1.5rem 1.25rem 2rem;
+    background: linear-gradient(180deg, var(--rail-top) 0%, var(--teal-core) 62%, var(--teal-deep) 100%);
+    border-right: 1px solid var(--teal-line);
+  }
+  nav.toc .brand { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; }
+  nav.toc .brand img { width: 3rem; height: 3rem; flex: none; filter: drop-shadow(0 2px 6px rgba(1, 40, 48, 0.45)); }
+  nav.toc .brand strong { display: block; font-size: 1.05rem; letter-spacing: 0.01em; }
+  nav.toc .brand span { display: block; font-size: 0.78rem; color: var(--ink-soft); }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+  nav.toc li { counter-increment: toc; }
+  nav.toc li a {
+    display: flex; gap: 0.6rem; padding: 0.3rem 0.5rem; border-radius: 6px;
+    color: var(--ink); text-decoration: none; font-size: 0.92rem; line-height: 1.35;
+  }
+  nav.toc li a::before { content: counter(toc); flex: none; width: 1.3rem; text-align: right; color: var(--aqua-pale); font-variant-numeric: tabular-nums; }
+  nav.toc li a:hover { background: rgba(1, 58, 68, 0.45); }
+  nav.toc li.key a { font-weight: 600; }
+  nav.toc li.key a::after { content: ""; flex: none; align-self: center; width: 0.5rem; height: 0.5rem; border-radius: 2px; background: var(--orange); margin-left: auto; }
+  nav.toc .appendix { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid rgba(188, 242, 237, 0.3); counter-reset: none; }
+  nav.toc .appendix a::before { content: none; }
+  nav.toc .legend { margin-top: 1.25rem; font-size: 0.78rem; color: var(--ink-soft); display: flex; gap: 0.5rem; align-items: center; }
+  nav.toc .legend i { width: 0.5rem; height: 0.5rem; border-radius: 2px; background: var(--orange); flex: none; }
+
+  main { padding: 2.5rem clamp(1.25rem, 4vw, 3.5rem) 5rem; min-width: 0; }
+  main > * { max-width: 64rem; }
+  main > section > *, main > header > *, main > footer > * { max-width: var(--measure); }
+  main > section > h2, main > section > .wide { max-width: none; }
+
+  header.title { margin-bottom: 2.5rem; }
+  header.title .eyebrow { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--aqua-pale); margin: 0 0 0.5rem; }
+  header.title h1 { font-size: clamp(2rem, 4.5vw, 2.9rem); line-height: 1.1; margin: 0 0 0.75rem; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+  header.title .lede { font-size: 1.12rem; color: var(--ink-soft); margin: 0; }
+
+  section { margin-top: 3.25rem; }
+  h2 {
+    font-size: 1.6rem; line-height: 1.2; margin: 0 0 0.9rem; padding-top: 0.9rem;
+    border-top: 2px solid var(--teal-light); font-weight: 700; text-wrap: balance;
+  }
+  h2 .num { color: var(--aqua); font-weight: 600; margin-right: 0.5rem; font-variant-numeric: tabular-nums; }
+  h3 { font-size: 1.14rem; margin: 2rem 0 0.5rem; color: var(--aqua-pale); font-weight: 650; }
+  h4 { font-size: 0.98rem; margin: 1.4rem 0 0.35rem; font-weight: 650; }
+  p { margin: 0 0 0.95rem; }
+  ul, ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+  li { margin-bottom: 0.35rem; }
+  li > ul, li > ol { margin-top: 0.35rem; }
+  strong { font-weight: 650; }
+
+  code, kbd, .path { font-family: var(--mono); font-size: 0.86em; }
+  code, .path { background: rgba(1, 58, 68, 0.75); border: 1px solid var(--teal-line); border-radius: 4px; padding: 0.06em 0.34em; overflow-wrap: anywhere; }
+  kbd {
+    display: inline-block; min-width: 1.55em; text-align: center; white-space: nowrap;
+    background: var(--teal-raised); color: var(--ink);
+    border: 1px solid var(--aqua); border-bottom-width: 2px; border-radius: 5px; padding: 0 0.38em; line-height: 1.45;
+  }
+  .ui { font-weight: 600; color: #ffffff; }
+  .menu { font-weight: 600; color: #ffffff; }
+
+  .table-wrap { overflow-x: auto; margin: 0 0 1.2rem; border: 1px solid var(--teal-line); border-radius: 10px; background: rgba(1, 58, 68, 0.45); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.8rem; border-bottom: 1px solid rgba(69, 149, 152, 0.45); }
+  thead th { background: var(--teal-deep); color: var(--aqua-pale); font-weight: 650; font-size: 0.82rem; letter-spacing: 0.03em; white-space: nowrap; }
+  tbody tr:last-child td, tbody tr:last-child th { border-bottom: 0; }
+  tbody th { font-weight: 650; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .decision, .note, .caution { border-radius: 10px; padding: 1rem 1.15rem 0.3rem; margin: 1.3rem 0 1.4rem; }
+  .decision { background: var(--teal-deep); border: 1px solid var(--orange); border-left-width: 6px; }
+  .decision > .tag, .note > .tag, .caution > .tag { display: block; font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; margin-bottom: 0.4rem; }
+  .decision > .tag { color: var(--orange); }
+  .note { background: var(--teal-raised); border: 1px solid var(--teal-line); }
+  .note > .tag { color: var(--aqua-pale); }
+  .caution { background: var(--teal-deep); border: 1px dashed var(--aqua); }
+  .caution > .tag { color: var(--aqua-pale); }
+  .decision h3, .note h3, .caution h3 { margin-top: 0; }
+
+  .steps { counter-reset: step; list-style: none; padding-left: 0; }
+  .steps > li { counter-increment: step; position: relative; padding-left: 2.4rem; margin-bottom: 0.6rem; }
+  .steps > li::before {
+    content: counter(step); position: absolute; left: 0; top: 0.1rem; width: 1.6rem; height: 1.6rem;
+    border-radius: 50%; background: var(--aqua-pale); color: var(--teal-deep);
+    font-weight: 700; font-size: 0.85rem; text-align: center; line-height: 1.6rem;
+  }
+
+  figure.shot { margin: 1.5rem 0 1.7rem; }
+  figure.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--teal-line); }
+  figure.shot figcaption { font-size: 0.86rem; color: var(--ink-soft); margin-top: 0.5rem; }
+  figure.shot figcaption b { color: var(--ink); font-weight: 650; }
+
+  footer.colophon { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--teal-line); font-size: 0.85rem; color: var(--ink-soft); }
+
+  @media (max-width: 58rem) {
+    .layout { display: block; }
+    nav.toc { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--teal-line); background: linear-gradient(180deg, var(--rail-top) 0%, var(--teal-core) 100%); }
+    nav.toc ol { columns: 2; column-gap: 1rem; }
+    nav.toc li { break-inside: avoid; }
+  }
+  @media (max-width: 34rem) { nav.toc ol { columns: 1; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  /* Paper keeps the teal as ink so a printed copy does not flood the page. */
+  @media print {
+    body { background: #ffffff; color: #111111; font-size: 10.5pt; }
+    .layout { display: block; }
+    nav.toc { position: static; height: auto; background: none; border: 0; padding: 0 0 1rem; }
+    nav.toc .brand span, nav.toc li a, nav.toc .legend { color: #111111; }
+    nav.toc li a::before { color: #024e5b; }
+    main { padding: 0; }
+    main > *, main > section > *, main > header > *, main > footer > * { max-width: none; }
+    a { color: #024e5b; }
+    h2 { border-top-color: #024e5b; break-after: avoid; }
+    h2 .num, h3, header.title .eyebrow { color: #024e5b; }
+    header.title .lede, figure.shot figcaption, footer.colophon { color: #333333; }
+    .ui, .menu, figure.shot figcaption b { color: #000000; }
+    code, .path { background: #eef5f5; border-color: #9cc3c5; }
+    kbd { background: #ffffff; color: #111111; border-color: #024e5b; }
+    .table-wrap { background: none; border-color: #9cc3c5; overflow: visible; }
+    thead th { background: #024e5b; color: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    th, td { border-bottom-color: #c9dedf; }
+    .decision, .note, .caution { background: none; break-inside: avoid; }
+    .decision { border-color: #eb5820; }
+    .decision > .tag { color: #c2410c; }
+    .note, .caution { border-color: #024e5b; }
+    .note > .tag, .caution > .tag { color: #024e5b; }
+    .steps > li::before { background: #024e5b; color: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    figure.shot { break-inside: avoid; }
+  }
+:root { --rail-top: #24747a; }
+main { overflow-wrap: anywhere; }
+nav.toc .brand img { height: 3rem; }
+.skip { position: fixed; inset: .5rem auto auto .5rem; transform: translateY(-180%); padding: .4rem .9rem; background: var(--teal-deep); z-index: 4; }
+.skip:focus { transform: none; }
+.table-wrap { max-width: 100%; }
+thead th { white-space: normal; }
+main.reference { max-width: 55rem; width: 100%; margin: 0 auto; }
+nav.toc .brand { color: inherit; text-decoration: none; }
+nav.toc .related { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(188,242,237,.3); }
+nav.toc .related h2 { all: unset; display: block; margin: 0 .5rem .25rem; font-size: .72rem; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; color: var(--orange); }
+nav.toc .related ul { list-style: none; margin: 0; padding: 0; }
+nav.toc .related li a::before { content: none; }
+nav.toc .related a { color: var(--ink-soft); }
+nav.toc a:focus-visible { outline: 2px solid var(--orange); outline-offset: 1px; }
+@media (min-width: 34.01rem) and (max-width: 58rem) { nav.toc .related ul { columns: 2; column-gap: 1rem; } }
+main.reference h1 { line-height: 1.22; }
+main.reference h2 { margin-top: 2.3rem; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+pre code { border: 0; background: transparent; }
+nav.toc .brand strong { line-height: 1.2; }
+@media screen and (prefers-color-scheme: dark) {
+  :root { --teal-core: #013d47; --teal-deep: #012d35; --teal-raised: #084d57; --rail-top: #1a6269; }
+}
+@media (max-width: 38rem) {
+  table.intake thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  table.intake, table.intake tbody, table.intake tr, table.intake th, table.intake td { display: block; width: 100%; }
+  table.intake tr { padding: .65rem 0; border-bottom: 1px solid var(--teal-line); }
+  table.intake tr > * { padding-block: .1rem; border: 0; }
+  table.intake tbody th { color: var(--orange); }
+  th,td { padding: .45rem; }
+}
+@media (prefers-contrast: more) {
+  :root { --teal-core:#002630; --teal-deep:#001e24; --ink:#fff; --ink-soft:#fff; --teal-line:#bcf2ed; --aqua:#e4ffff; --rail-top:#024e5b; }
+  nav.toc li a { text-decoration:underline; }
+}
+@media print {
+  @page {margin: 16mm 17mm;}
+  nav.toc, .skip { display:none; }
+  body { background:#fff; color:#111; }
+  .layout { min-height:0; }
+  h3, h4 { break-after:avoid; }
+  figure.shot img { max-height: 125mm; object-fit:contain; border:0; }
+  p, li { widows: 2; orphans: 2; }
+  tr { break-inside:avoid; }
+  section { margin-top:2rem; }
+  table.intake tbody th { color:#111; }
+}
+
+figure.shot img[src$="save.png"] {width:auto;max-width:100%;margin-inline:auto;}
+figure.shot figcaption strong {color:var(--ink);}
+@media print {figure.shot figcaption strong {color:#111;}}
+</style></head><body><a class="skip" href="#reading">Skip to content</a><div class="layout"><nav class="toc" aria-label="Contents"><a class="brand" href="#reading"><img src="../assets/traits-icon.png" alt="" width="48" height="48"><div><strong>Traits 2026.1</strong><span>Raw NEXUS</span></div></a><ol><li><a href="#reading-the-inventory">Reading the inventory</a></li><li><a href="#what-the-files-recover">What the files recover</a></li><li><a href="#cross-platform-example">Cross-platform example</a></li></ol><div class="related"><h2>Also in Traits</h2><ul><li><a href="../getting-started.html">Getting Started</a></li><li><a href="../index.html">User Guide</a></li><li><a href="../help.html">Traits Help</a></li><li><a href="https://github.com/fishphylogeny/traits-releases">Traits on GitHub</a></li></ul></div></nav><main class="reference" id="reading" tabindex="-1"><p class="back"><a href="../index.html#recover-work">← Recover work in the User Guide</a></p><h1>Raw NEXUS recovery and interoperability 1.0.0</h1>
+<p>Open a copy of the project as a directory. On macOS use <strong>Show Package Contents</strong>. The exact case-sensitive relative path is <strong><code>raw NEXUS/inventory.json</code></strong>. There is one ASCII space between <code>raw</code> and <code>NEXUS</code>. No installation of Traits, IQ-TREE, or PAUP* is required. If the folder is absent, the project may predate this extension. If the primary manifest is unreadable, start with this inventory. If the inventory itself is damaged, individual <code>.nex</code> files and their neighboring <code>.json</code> companions can still be opened by hand.</p>
+<p>The field-level contract is available as <a href="inventory-1.0.schema.json">JSON Schema</a>.</p>
+<h2 id="reading-the-inventory">Reading the inventory</h2>
+<ol class="steps">
+<li>Decode the inventory as UTF-8 JSON. Require <code>format = org.fishphylogeny.raw-nexus</code> and a supported <code>version</code>. The example supports exactly 1.0.0. An unfamiliar version warrants a compatible reader.</li>
+<li>Read <code>omissions</code> for datasets or features the writer could not project. For each <code>entries</code> member, keep <code>kind</code>, <code>id</code>, original <code>name</code>, canonical <code>source</code>, and <code>notes</code>. When an identical tree is mirrored by both applications, <code>alsoRepresentedIn</code> can list the other source. Divergent representations retain separate paths even when an ID matches.</li>
+<li>Resolve <code>path</code> and <code>metadataPath</code> relative to the inventory directory. Reject absolute, traversing, or symlinked children. Verify their bytes against <code>sha256</code> and <code>metadataSHA256</code> respectively. Hashes are lowercase hexadecimal SHA-256 of the file exactly as stored.</li>
+<li>Pass the NEXUS bytes to a data parser. Names may contain Unicode, spaces, and escaped apostrophes. The first line is <code>#NEXUS</code>. Files use UTF-8 without a BOM and LF line endings. The writer emits DATA, SETS, ASSUMPTIONS, and TREES blocks as appropriate. Companion JSON supplies meanings and identifiers outside these blocks.</li>
+</ol>
+<p>The root also includes <code>projectID</code>, a map of canonical package-relative <code>sourceSHA256</code> values, and the module version map. A standalone reader needs only the inventory and listed files. Hashes detect changes to bytes. They do not authenticate authorship. An older application can preserve this directory while updating a different canonical revision. If freshness matters and canonical data is available, compare its hashes.</p>
+<p>Each basename is a lowercase UUID. The collection directory identifies Traits alignments, morphology, and trees. Entries are sorted by relative path. Titles and labels do not serve as filenames. Ordinary duplicate titles are safe. Case-insensitive colliding terminal labels receive distinct deterministic aliases, with the exact original spelling in the companion. Treat the source collection and ID together as a key.</p>
+<h2 id="what-the-files-recover">What the files recover</h2>
+<p><strong>Molecular matrices.</strong> One file per represented DNA or RNA alignment, with the persisted row order, ambiguity symbols, gaps, and missing data. A row of N remains a present row. The writer keeps an alignment whole when the application has no explicit locus map. It recovers simple numerical CHARSET declarations in supported original NEXUS SETS blocks when the archived input digest matches. Coordinates are one-based and local to that alignment. More complex source expressions remain in the archived original. Character sets and codon positions do not establish separate genes.</p>
+<p><strong>Morphology.</strong> A DATA block carries discrete states, character and state labels. Parentheses denote polymorphism, braces uncertainty, <code>?</code> missing, and <code>-</code> inapplicable. Supported ordering, weights, and exclusion sets appear in ASSUMPTIONS. Named sets and partitions use stable IDs with names in the sidecar. Custom state order and step-matrix text require the sidecar when plain NEXUS assumptions cannot express the stored semantics faithfully. The Traits matrix preserves document row order. Unsupported cell encodings produce an omission.</p>
+<p><strong>Trees.</strong> A TREES block describes each stored canonical topology with quoted labels and unambiguous native branch lengths. A rooted or unrooted marker is emitted when supported by scientific provenance. Tree sidecars carry stable node and edge IDs, imported labels, typed numeric values with their original targets, scientific rootedness, and available tree-linked time layouts, units, and display-root information. Read the sidecar for support definitions or multiple numeric values. A consensus frequency and a bootstrap percentage can have different meanings even if both read 75. Underlying trees in archived engine files, pending imports, and individual resampling replicates are not library trees until stored as such.</p>
+<p><strong>Preserved elsewhere.</strong> Original imports and analysis reports remain canonical archives. Generated NEXUS is an interoperable scientific projection. Raw images, external location bookmarks, attachments, workspace layout, editing history, full evidentiary records, and arbitrary third-party schemas are outside the projection. An incomplete entry is reported through notes or an omission. Consult the canonical project or exact source when these details matter. Recovery by third-party software is a read-only contract. A writer that edits these backups cannot update the authoritative project.</p>
+<h2 id="cross-platform-example">Cross-platform example</h2>
+<p>Download <a href="read_raw_nexus.py">read_raw_nexus.py</a>. From a terminal run:</p>
+<pre><code>python3 read_raw_nexus.py &quot;Museum study.sysproject&quot;</code></pre>
+<p>On Windows, <code>py -3</code> may be used in place of <code>python3</code>. The script prints one JSON line per verified entry and reports omissions on standard error. In Python, iterate over <code>entries(Path(&quot;Museum study.sysproject&quot;))</code> to obtain each descriptor and local NEXUS path, then hand that path to a scientific parser. The reader never opens the canonical manifest or writes to the project.</p>
+<p>The public NEXUS syntax is described by Maddison, Swofford, and Maddison (1997). <a href="https://doi.org/10.1093/sysbio/46.4.590">Original specification</a></p><footer><a href="Raw-NEXUS-1.0.md">Markdown source</a> · <a href="Version-History.html">Format history</a></footer></main></div></body></html>

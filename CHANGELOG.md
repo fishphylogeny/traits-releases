@@ -1,0 +1,14 @@
+# What’s new in Traits
+
+[Traits README](README.md) · [Version history](VERSIONS.md) · [All releases](https://github.com/fishphylogeny/traits-releases/releases)
+
+## Traits 2026.1 (build 251)
+
+**Initial release pending qualification.** The release date has not been set.
+
+- **Follow a score back to its evidence.** Keep discrete character definitions, observations, specimens, photographs, and citations together in a Systematics Project.
+- **Examine a phylogeny.** Open a tree on its own, browse a collection, or map characters from your matrix onto the tree.
+- **Analyze and share.** Work with morphological and molecular data, run built-in parsimony or connect IQ-TREE or PAUP\*, and choose result trees to keep. Export trees, NEXUS matrices, and illustrated figures.
+- **Learn with a practice copy.** Follow the illustrated guide using the bundled *Icelinus* project and save your own copy.
+
+[Installation and requirements](INSTALL.md) · [Getting Started](guide/Traits-Getting-Started.md) · [Back to the Traits README](README.md)

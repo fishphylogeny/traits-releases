@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><title>Traits Help · Build 251</title><style>
+/* Every color comes from the Traits app icon: background gradient #459598 to
+   #024e5b, aqua tiles #bcf2ed to #6ec4c5, orange tiles #ff9b63 to #eb5820. */
+:root {
+  --teal-deep: #013a44; --teal-core: #024e5b; --teal-raised: #0a5b68; --teal-line: #2a7781;
+  --teal-light: #459598; --aqua: #6ec4c5; --aqua-pale: #bcf2ed; --rail-top: #24747a;
+  --ink: #eef8f7; --ink-soft: #cbe6e4; --orange: #ff9b63; --orange-deep: #eb5820;
+  --measure: 44rem;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1.25rem; }
+body { margin: 0; background: var(--teal-core); color: var(--ink); font: 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: var(--aqua-pale); text-underline-offset: 0.18em; }
+a:hover { color: #fff; }
+a:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 3px; }
+.skip { position: fixed; inset: .5rem auto auto .5rem; transform: translateY(-180%); padding: .4rem .9rem; background: var(--teal-deep); z-index: 4; }
+.skip:focus { transform: none; }
+
+.layout { display: grid; grid-template-columns: 16.5rem minmax(0, 1fr); min-height: 100vh; }
+nav.toc {
+  position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: 1.4rem 1rem 2rem;
+  background: linear-gradient(180deg, var(--rail-top) 0%, var(--teal-core) 62%, var(--teal-deep) 100%);
+  border-right: 1px solid var(--teal-line); scrollbar-width: thin; scrollbar-color: var(--teal-light) transparent;
+}
+nav.toc .brand { display: flex; align-items: center; gap: .7rem; margin: 0 0 1.1rem .35rem; color: inherit; text-decoration: none; }
+nav.toc .brand img { width: 2.9rem; height: 2.9rem; flex: none; filter: drop-shadow(0 2px 6px rgba(1, 40, 48, .45)); }
+nav.toc .brand strong { display: block; font-size: 1.04rem; line-height: 1.2; }
+nav.toc .brand span { display: block; font-size: .78rem; color: var(--ink-soft); }
+nav.toc h2 { all: unset; display: block; margin: 1.05rem 0 .25rem .5rem; font-size: .7rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--orange); }
+nav.toc ul { list-style: none; margin: 0; padding: 0; }
+nav.toc li { margin: 0; }
+nav.toc li a { display: block; padding: .2rem .5rem; border-radius: 6px; border-left: 3px solid transparent; color: var(--ink); text-decoration: none; font-size: .9rem; line-height: 1.35; }
+nav.toc li a:hover { background: rgba(1, 58, 68, .45); }
+nav.toc li a.here { border-left-color: var(--orange); background: rgba(1, 58, 68, .6); font-weight: 600; }
+nav.toc .related { margin-top: 1rem; border-top: 1px solid rgba(188, 242, 237, .3); }
+nav.toc .related a { color: var(--ink-soft); }
+nav.toc a:focus-visible { outline: 2px solid var(--orange); outline-offset: 1px; }
+
+main { padding: 2.4rem clamp(1.25rem, 4vw, 3.5rem) 5rem; min-width: 0; overflow-wrap: anywhere; }
+main > * { max-width: 62rem; }
+main > header > *, main section > * { max-width: var(--measure); }
+main section > .wide, main section > h2, main section > h3 { max-width: none; }
+
+header.title { margin-bottom: 1.6rem; }
+header.title .eyebrow { font-size: .78rem; letter-spacing: .13em; text-transform: uppercase; color: var(--orange); font-weight: 700; margin: 0 0 .5rem; }
+header.title h1 { font-size: clamp(2rem, 4.5vw, 2.9rem); line-height: 1.08; margin: 0 0 .8rem; font-weight: 700; letter-spacing: -.015em; text-wrap: balance; }
+header.title .lede { font-size: 1.12rem; color: var(--ink-soft); margin: 0 0 .6rem; }
+
+.part { margin-top: 4rem; }
+.part > h2 {
+  display: flex; align-items: baseline; gap: .9rem; margin: 0 0 .4rem; padding: 1.1rem 1.3rem; border-radius: 14px;
+  background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal-raised) 55%, var(--teal-deep) 100%);
+  border: 1px solid var(--teal-line); font-size: 1.75rem; line-height: 1.15; font-weight: 700; letter-spacing: -.01em;
+}
+.part > h2 .num { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--teal-deep); background: var(--orange); border-radius: 999px; padding: .28rem .7rem; font-weight: 800; white-space: nowrap; transform: translateY(-.25rem); }
+.part > p.partlede { color: var(--ink-soft); margin: .8rem 0 0; max-width: var(--measure); }
+
+section.chapter { margin-top: 2.6rem; }
+section.chapter > h3 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 .7rem; padding-top: .8rem; border-top: 2px solid var(--teal-light); font-weight: 700; text-wrap: balance; }
+section.chapter > h3::before { content: ""; display: inline-block; width: .62rem; height: .62rem; border-radius: 2px; background: var(--orange); margin-right: .6rem; transform: translateY(-.12rem); }
+h4 { font-size: 1.06rem; margin: 1.7rem 0 .45rem; color: var(--aqua-pale); font-weight: 650; }
+p { margin: 0 0 .85rem; }
+ul, ol { margin: 0 0 1rem; padding-left: 1.3rem; }
+li { margin-bottom: .32rem; }
+main ul { list-style: none; padding-left: 1.15rem; }
+main ul > li { position: relative; }
+main ul > li::before { content: ""; position: absolute; left: -1.05rem; top: .58em; width: .36rem; height: .36rem; border-radius: 1px; background: var(--aqua); }
+strong { font-weight: 650; color: #fff; }
+code, kbd { font-family: var(--mono); font-size: .86em; }
+code { background: rgba(1, 58, 68, .75); border: 1px solid var(--teal-line); border-radius: 4px; padding: .06em .34em; }
+kbd { display: inline-block; min-width: 1.55em; text-align: center; white-space: nowrap; background: var(--teal-raised); color: var(--ink); border: 1px solid var(--aqua); border-bottom-width: 2px; border-radius: 5px; padding: 0 .38em; line-height: 1.45; }
+
+.table-wrap { overflow-x: auto; margin: .2rem 0 1.2rem; border: 1px solid var(--teal-line); border-radius: 10px; background: rgba(1, 58, 68, .45); max-width: 100%; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .8rem; border-bottom: 1px solid rgba(69, 149, 152, .45); }
+thead th { background: var(--teal-deep); color: var(--aqua-pale); font-weight: 650; font-size: .8rem; letter-spacing: .04em; }
+tbody tr:last-child td, tbody tr:last-child th { border-bottom: 0; }
+tbody th { font-weight: 650; color: #fff; white-space: nowrap; }
+
+.note { border-radius: 10px; padding: .85rem 1.1rem .15rem; margin: 1.2rem 0 1.3rem; background: var(--teal-deep); border: 1px solid var(--orange); border-left-width: 6px; }
+.note > .tag { display: block; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; margin-bottom: .35rem; color: var(--orange); }
+
+.steps { counter-reset: step; list-style: none; padding-left: 0; }
+.steps > li { counter-increment: step; position: relative; padding-left: 2.4rem; margin-bottom: .6rem; }
+.steps > li::before { content: counter(step); position: absolute; left: 0; top: .05rem; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--orange); color: var(--teal-deep); font-weight: 800; font-size: .85rem; text-align: center; line-height: 1.6rem; }
+
+figure.shot { margin: 1.3rem 0 1.7rem; }
+figure.shot a { display: block; width: fit-content; max-width: 100%; }
+figure.shot img { display: block; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 0 0 1px var(--teal-line), 0 10px 28px rgba(1, 30, 36, .45); }
+figure.shot figcaption { font-size: .86rem; color: var(--ink-soft); margin-top: .6rem; max-width: var(--measure); }
+figure.shot figcaption strong { color: var(--ink); font-weight: 600; }
+figure.shot figcaption > strong:first-child { color: var(--orange); font-weight: 700; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.2rem; align-items: start; }
+.pair.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pair figure.shot { margin: 1.1rem 0 1.4rem; }
+
+footer.colophon { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--teal-line); font-size: .85rem; color: var(--ink-soft); }
+
+@media screen and (prefers-color-scheme: dark) {
+  :root { --teal-core: #013d47; --teal-deep: #012d35; --teal-raised: #084d57; --rail-top: #1a6269; }
+}
+@media (max-width: 58rem) {
+  .layout { display: block; }
+  nav.toc { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--teal-line); }
+  nav.toc ul { columns: 2; column-gap: 1rem; }
+  nav.toc li { break-inside: avoid; }
+  .pair, .pair.three { grid-template-columns: 1fr; }
+}
+@media (max-width: 34rem) { nav.toc ul { columns: 1; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-contrast: more) {
+  :root { --teal-core: #002630; --teal-deep: #001e24; --ink: #fff; --ink-soft: #fff; --teal-line: #bcf2ed; --aqua: #e4ffff; --rail-top: #024e5b; }
+  nav.toc li a { text-decoration: underline; }
+}
+/* Paper keeps the teal as ink so a printed copy does not flood the page. */
+@media print {
+  @page { margin: 16mm 17mm; }
+  body { background: #fff; color: #111; font-size: 10.5pt; }
+  .layout { display: block; min-height: 0; }
+  nav.toc, .skip { display: none; }
+  main { padding: 0; }
+  main > *, main > header > *, main section > * { max-width: none; }
+  a { color: #024e5b; }
+  strong, tbody th { color: #000; }
+  header.title .eyebrow, h4 { color: #024e5b; }
+  header.title .lede, figure.shot figcaption, footer.colophon, .part > p.partlede { color: #333; }
+  .part { break-before: page; margin-top: 0; }
+  .part > h2 { background: none; border: 0; border-bottom: 3px solid #024e5b; border-radius: 0; padding: 0 0 .3rem; color: #024e5b; }
+  .part > h2 .num { background: #eb5820; color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  section.chapter > h3 { border-top-color: #024e5b; break-after: avoid; }
+  section.chapter > h3::before, .steps > li::before { background: #eb5820; color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  main ul > li::before { background: #024e5b; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h4 { break-after: avoid; }
+  code { background: #eef5f5; border-color: #9cc3c5; }
+  kbd { background: #fff; color: #111; border-color: #024e5b; }
+  .table-wrap { background: none; border-color: #9cc3c5; overflow: visible; }
+  thead th { background: #024e5b; color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  th, td { border-bottom-color: #c9dedf; }
+  tr { break-inside: avoid; }
+  .note { background: none; border-color: #eb5820; break-inside: avoid; }
+  .note > .tag, figure.shot figcaption > strong:first-child { color: #c2410c; }
+  figure.shot figcaption strong { color: #111; }
+  figure.shot { break-inside: avoid; }
+  figure.shot img { max-height: 120mm; width: auto; box-shadow: none; border-color: #9cc3c5; }
+  p, li { widows: 2; orphans: 2; }
+}
+</style></head><body><a class="skip" href="#reading">Skip to guide</a><div class="layout" id="contents"><nav class="toc" aria-label="Contents"><a class="brand" href="#reading"><img src="assets/traits-icon.png" alt="" width="48" height="48"><div><strong>Traits 2026.1</strong><span>Help · Build 251</span></div></a><h2>Scoring and editing</h2><ul><li><a href="#i-can-t-change-a-score">I can't change a score</a></li><li><a href="#typing-a-number-does-nothing">Typing a number does nothing</a></li><li><a href="#coding-will-not-accept-a-state-number">Coding will not accept a state number</a></li><li><a href="#a-taxon-or-a-character-is-missing-from-matrix">A taxon or a character is missing from Matrix</a></li><li><a href="#i-moved-a-row-or-a-column-by-accident">I moved a row or a column by accident</a></li></ul><h2>Going back</h2><ul><li><a href="#i-made-changes-and-i-want-the-earlier-version">I made changes and I want the earlier version</a></li><li><a href="#i-want-one-score-back">I want one score back</a></li><li><a href="#which-command-takes-me-back">Which command takes me back</a></li><li><a href="#traits-quit-before-i-saved">Traits quit before I saved</a></li><li><a href="#i-am-about-to-make-a-large-change">I am about to make a large change</a></li></ul><h2>Saving, images, and sharing</h2><ul><li><a href="#traits-will-not-save">Traits will not save</a></li><li><a href="#an-image-is-missing">An image is missing</a></li><li><a href="#my-collaborator-cannot-see-the-images">My collaborator cannot see the images</a></li></ul><h2>Inside a project</h2><ul><li><a href="#recover-the-data-without-traits">Recover the data without Traits</a></li></ul><h2>Importing, trees, and searches</h2><ul><li><a href="#an-import-added-duplicate-taxa">An import added duplicate taxa</a></li><li><a href="#an-alignment-will-not-import">An alignment will not import</a></li><li><a href="#a-large-import-seems-to-have-stopped">A large import seems to have stopped</a></li><li><a href="#the-tree-shows-no-character-changes">The tree shows no character changes</a></li><li><a href="#traits-cannot-find-iq-tree-or-paup">Traits cannot find IQ-TREE or PAUP*</a></li><li><a href="#the-sample-morphology-search-will-not-run">The sample morphology search will not run</a></li><li><a href="#a-saved-run-has-lost-its-files">A saved run has lost its files</a></li></ul><h2>Reporting a problem</h2><ul><li><a href="#what-to-include">What to include</a></li></ul><div class="related"><h2>Also in Traits</h2><ul><li><a href="getting-started.html">Getting Started</a></li><li><a href="index.html">User Guide</a></li><li><a href="https://github.com/fishphylogeny/traits-releases">Traits on GitHub</a></li></ul></div></nav><main id="reading" tabindex="-1"><header class="title"><p class="eyebrow">For Mac · Build 251</p><h1>Traits Help</h1><p class="lede">Find the problem, then follow the steps.</p></header>
+<section class="chapter" id="introduction" style="margin-top:0"><p>Each answer names the commands as they appear in Traits. To learn the basic steps, read <a href="getting-started.html">Getting Started</a>. For every workspace and menu, read the <a href="index.html">User Guide</a>.</p>
+<p>To try an answer safely, choose <strong>Help → Open Bundled Sample Project</strong>. Traits opens a fresh practice copy each time.</p></section>
+<div class="part" id="scoring-and-editing"><h2>Scoring and editing</h2>
+<section class="chapter" id="i-can-t-change-a-score"><h3>I can't change a score</h3>
+<p>The matrix is locked. The toolbar shows <strong>Locked</strong>.</p>
+<ol class="steps">
+<li>Click the lock in the toolbar, or choose <strong>Matrix → Unlock Morphology</strong>.</li>
+<li>Select the cell and score it.</li>
+</ol>
+<p><strong>Traits → Settings… → General → Matrix editing when opened</strong> sets whether projects open locked.</p>
+<figure class="shot"><a href="images/settings-general.png"><img src="images/settings-general.png" alt="Settings, General." width="680" height="610" loading="lazy"></a><figcaption><strong>Matrix editing when opened.</strong> Choose <strong>Locked</strong> or <strong>Unlocked</strong>.</figcaption></figure></section>
+<section class="chapter" id="typing-a-number-does-nothing"><h3>Typing a number does nothing</h3>
+<ol class="steps">
+<li>Check that the toolbar shows <strong>Unlocked</strong>.</li>
+<li>Click a cell in Matrix so the grid has the keyboard.</li>
+<li>Choose <strong>View → Character State Display → Numeric</strong>. A cell accepts one key, a state number, <code>?</code>, or <code>-</code>.</li>
+</ol>
+<p>In Written display, select the cell and choose <strong>Matrix → Choose Score…</strong>. Cells in DNA and Evidence do not accept typed scores.</p></section>
+<section class="chapter" id="coding-will-not-accept-a-state-number"><h3>Coding will not accept a state number</h3>
+<p>Coding accepts the states the character defines. It can add only the next state in sequence, so a character with states 0 and 1 accepts 2 and refuses 4. Read the status message under the row. To name the states first, select the character in Matrix and choose <strong>Edit Character…</strong>.</p></section>
+<section class="chapter" id="a-taxon-or-a-character-is-missing-from-matrix"><h3>A taxon or a character is missing from Matrix</h3>
+<p>It is hidden. Choose <strong>Matrix → Show Hidden Content</strong> or <strong>Matrix → Visibility History</strong>. A character set can also hide its members. Check <strong>Visibility</strong> in <strong>Matrix → Character Sets…</strong>.</p></section>
+<section class="chapter" id="i-moved-a-row-or-a-column-by-accident"><h3>I moved a row or a column by accident</h3>
+<p>Choose <strong>Edit → Undo</strong> (<kbd>⌘Z</kbd>). Traits records a move as one change. Scores, evidence, and definitions travel with the row or the column.</p></section>
+</div>
+<div class="part" id="going-back"><h2>Going back</h2>
+<section class="chapter" id="i-made-changes-and-i-want-the-earlier-version"><h3>I made changes and I want the earlier version</h3>
+<p>Save what you have first. Then compare before you restore.</p>
+<ol class="steps">
+<li>Choose <strong>File → Save As…</strong> and save a copy under a new name. Keep a backup of the original <code>.sysproject</code>.</li>
+<li>Open <strong>History</strong>. Find a Time Capsule or a Daily Checkpoint from before the changes.</li>
+<li>Open <strong>Compare</strong>. Set <strong>Dataset B</strong> to that Time Capsule or earlier state.</li>
+<li>Read <strong>Differences</strong>. Each row names the taxon, the character, and both scores.</li>
+<li>To return the whole project, choose <strong>Restore Time Capsule…</strong> in History. The project must be unlocked.</li>
+</ol>
+<p>Traits saves a safety capsule of the current state before it restores, and one Undo reverses the restore.</p>
+<figure class="shot wide"><a href="images/history.png"><img src="images/history.png" alt="History with a Time Capsule selected." width="1320" height="820" loading="lazy"></a><figcaption><strong>History.</strong> Select a record to read its details.</figcaption></figure>
+<figure class="shot"><a href="images/compare-menu.png"><img src="images/compare-menu.png" alt="The Dataset B menu with the Time Capsule submenu." width="574" height="243" loading="lazy"></a><figcaption><strong>Dataset B.</strong> Choose the earlier state.</figcaption></figure>
+<figure class="shot wide"><a href="images/compare-differences.png"><img src="images/compare-differences.png" alt="The Differences tab listing two changed scores." width="1320" height="420" loading="lazy"></a><figcaption><strong>Differences.</strong> The scores that differ.</figcaption></figure></section>
+<section class="chapter" id="i-want-one-score-back"><h3>I want one score back</h3>
+<ol class="steps">
+<li>Select the cell and choose <strong>Evidence → Open Full Observation</strong> (<kbd>⌘D</kbd>).</li>
+<li>Scroll to <strong>Scientific Revision History</strong>.</li>
+<li>Choose <strong>Revert Observation to This Revision…</strong> under the revision you want.</li>
+</ol>
+<figure class="shot wide"><a href="images/observation-revisions.png"><img src="images/observation-revisions.png" alt="Scientific Revision History with a Revert button under each revision." width="760" height="720" loading="lazy"></a><figcaption><strong>Revisions.</strong> Each row shows the date and the change.</figcaption></figure></section>
+<section class="chapter" id="which-command-takes-me-back"><h3>Which command takes me back</h3>
+<div class="table-wrap wide"><table><thead><tr><th scope="col">Situation</th><th scope="col">Choose</th></tr></thead><tbody>
+<tr><th scope="row">The last edit was wrong</th><td><strong>Edit → Undo</strong> (<kbd>⌘Z</kbd>)</td></tr>
+<tr><th scope="row">One score needs its earlier value</th><td><strong>Revert Observation to This Revision…</strong> in the Observation window</td></tr>
+<tr><th scope="row">A set of changes was wrong</th><td><strong>Restore Time Capsule…</strong> in History</td></tr>
+<tr><th scope="row">You want the last saved state</th><td><strong>File → Revert to Saved…</strong></td></tr>
+<tr><th scope="row">Traits quit unexpectedly</th><td><strong>File → Recover Projects…</strong></td></tr>
+</tbody></table></div>
+<p>Undo and Redo last until the project closes. Time Capsules and Daily Checkpoints stay in the saved project.</p></section>
+<section class="chapter" id="traits-quit-before-i-saved"><h3>Traits quit before I saved</h3>
+<ol class="steps">
+<li>Choose <strong>File → Recover Projects…</strong>.</li>
+<li>Choose <strong>Open</strong> on the row you need. The recovery opens as an unsaved document.</li>
+<li>Choose <strong>File → Save</strong>.</li>
+</ol>
+<p><strong>Discard</strong> removes one recovery copy. Closing the window leaves the copies in place.</p></section>
+<section class="chapter" id="i-am-about-to-make-a-large-change"><h3>I am about to make a large change</h3>
+<ol class="steps">
+<li>Open <strong>History</strong> and choose <strong>Create Time Capsule…</strong>. Give it a name and a note.</li>
+<li>Choose <strong>File → Save As…</strong> for a dated copy.</li>
+<li>Back up the <code>.sysproject</code>, and the image folder if the images sit outside the project.</li>
+</ol>
+<figure class="shot"><a href="images/create-time-capsule.png"><img src="images/create-time-capsule.png" alt="The Create Time Capsule sheet." width="460" height="252" loading="lazy"></a><figcaption><strong>Create Time Capsule…</strong> Name the state you want to return to.</figcaption></figure></section>
+</div>
+<div class="part" id="saving-images-and-sharing"><h2>Saving, images, and sharing</h2>
+<section class="chapter" id="traits-will-not-save"><h3>Traits will not save</h3>
+<ol class="steps">
+<li>Choose <strong>File → Save As…</strong> and pick a folder you can write to.</li>
+<li>If <strong>Allow Traits to Save This Project</strong> appears, choose the folder that holds the project.</li>
+</ol>
+<p>If you cancel the save panel while closing, Traits keeps the project open.</p></section>
+<section class="chapter" id="an-image-is-missing"><h3>An image is missing</h3>
+<div class="table-wrap wide"><table><thead><tr><th scope="col">Where the image was stored</th><th scope="col">Choose</th></tr></thead><tbody>
+<tr><th scope="row">A Project Media Folder that moved</th><td><strong>File → Images and Project Copies → Relocate Project Media Folder…</strong></td></tr>
+<tr><th scope="row">Its original place on disk</th><td>Select the image in Gallery and choose <strong>Locate Missing Image…</strong></td></tr>
+</tbody></table></div>
+<p>After you locate one image, Traits offers to find the others in the same folder.</p></section>
+<section class="chapter" id="my-collaborator-cannot-see-the-images"><h3>My collaborator cannot see the images</h3>
+<p>The images sit outside the project. Choose <strong>File → Images and Project Copies → Export with Images Embedded…</strong>, or <strong>Export Portable Copy…</strong> in Gallery, and send that copy.</p></section>
+</div>
+<div class="part" id="inside-a-project"><h2>Inside a project</h2>
+<section class="chapter" id="recover-the-data-without-traits"><h3>Recover the data without Traits</h3>
+<p>A <code>.sysproject</code> is a folder that Finder shows as one file. Each time Traits saves, it writes the matrix, the alignments, and the trees as NEXUS files in the <code>raw NEXUS</code> folder of the project.</p>
+<ol class="steps">
+<li>In Finder, make a copy of the project.</li>
+<li>Control-click the copy and choose <strong>Show Package Contents</strong>.</li>
+<li>Open <code>raw NEXUS/FIND TRAITS DATA.txt</code>. It lists each dataset and the file that holds it.</li>
+<li>Copy the <code>.nex</code> file and its <code>.json</code> file out of the package.</li>
+<li>Open the <code>.nex</code> file in a text editor or in a program that reads NEXUS.</li>
+</ol>
+<div class="table-wrap wide"><table><thead><tr><th scope="col">To recover</th><th scope="col">Look in</th></tr></thead><tbody>
+<tr><th scope="row">The morphological matrix</th><td><code>raw NEXUS/v1/traits-morphology/</code></td></tr>
+<tr><th scope="row">A DNA alignment</th><td><code>raw NEXUS/v1/traits-alignment/</code></td></tr>
+<tr><th scope="row">The trees</th><td><code>raw NEXUS/v1/traits-tree/</code></td></tr>
+<tr><th scope="row">The images stored in the project</th><td><code>shared/attachments/data/</code></td></tr>
+</tbody></table></div>
+<ul>
+<li>Each NEXUS file is an export of the last save.</li>
+<li>A project last saved by an older version may lack the <code>raw NEXUS</code> folder until you save it again.</li>
+<li>Traits does not read changes made inside the package, so edit the copies.</li>
+</ul>
+<p>For every file in a project, read <a href="index.html#inside-a-project">Inside a project</a> in the User Guide.</p></section>
+</div>
+<div class="part" id="importing-trees-and-searches"><h2>Importing, trees, and searches</h2>
+<section class="chapter" id="an-import-added-duplicate-taxa"><h3>An import added duplicate taxa</h3>
+<p>Traits looks for an exact name first. When adding data to a project, it can match underscores with spaces if the match is unique. Check capitalization, punctuation, and accents. If the two rows represent the same taxon, undo the import, correct the name, and import again.</p></section>
+<section class="chapter" id="an-alignment-will-not-import"><h3>An alignment will not import</h3>
+<p>Traits reports sequences of unequal length. Check the dimensions and the interleaving in the source file.</p></section>
+<section class="chapter" id="a-large-import-seems-to-have-stopped"><h3>A large import seems to have stopped</h3>
+<p>Wait for the <strong>Importing</strong> indicator to finish. The rest of the app stays responsive during an import.</p></section>
+<section class="chapter" id="the-tree-shows-no-character-changes"><h3>The tree shows no character changes</h3>
+<div class="table-wrap wide"><table><thead><tr><th scope="col">Cause</th><th scope="col">Choose</th></tr></thead><tbody>
+<tr><th scope="row">Optimization is off</th><td><strong>Optimize</strong></td></tr>
+<tr><th scope="row">The project was reopened</th><td><strong>Optimize</strong> again. Traits reconstructs the changes each session.</td></tr>
+<tr><th scope="row">The basal split is collapsed</th><td><strong>Branches → Collapse Basal Split</strong> to turn it off</td></tr>
+<tr><th scope="row">The branch has zero length in a phylogram</th><td><strong>Cladogram</strong></td></tr>
+</tbody></table></div></section>
+<section class="chapter" id="traits-cannot-find-iq-tree-or-paup"><h3>Traits cannot find IQ-TREE or PAUP*</h3>
+<p>Choose <strong>Traits → Settings… → Analysis</strong>, then <strong>Choose Executable…</strong> beside the program. For IQ-TREE 3, first copy the entire extracted IQ-TREE folder into <strong>Applications</strong> in Finder. In Traits, choose <code>iqtree3</code> from the <strong>bin</strong> folder in that copy. Check for <strong>Detected IQ-TREE</strong> and its version. For a search with no outside program, turn on <strong>Built-in Parsimony Search</strong>.</p>
+<figure class="shot"><a href="images/settings-analysis.png"><img src="images/settings-analysis.png" alt="Settings, Analysis." width="680" height="510" loading="lazy"></a><figcaption><strong>Analysis.</strong> Traits reports the version of each program it detects.</figcaption></figure></section>
+<section class="chapter" id="the-sample-morphology-search-will-not-run"><h3>The sample morphology search will not run</h3>
+<p>Use IQ-TREE 3.1.4 for COI. For the sample morphological matrix, choose IQ-TREE 2.4.0, <strong>Custom search</strong>, <strong>Project morphology</strong>, one search without branch support, and <strong>Split by State Count</strong>. Check the three groups before selecting <strong>Variable-only sampling [+ASC]</strong> for this practice search. Follow the <a href="index.html#run-a-search">sample search steps</a>. A score printed before an engine error does not confirm a completed search.</p>
+<p>To bring a completed result into Tree, select the run in <strong>Analysis → Analysis Runs</strong> and choose <strong>Add Trees to Project…</strong> above the run files.</p></section>
+<section class="chapter" id="a-saved-run-has-lost-its-files"><h3>A saved run has lost its files</h3>
+<p>Choose <strong>Analysis → Analysis Runs</strong>, select the run, and choose <strong>Locate Folder…</strong>. Select the folder that contains <code>run.json</code>, then save the project.</p></section>
+</div>
+<div class="part" id="reporting-a-problem"><h2>Reporting a problem</h2>
+<section class="chapter" id="what-to-include"><h3>What to include</h3>
+<p>Send the report to traits.application@gmail.com.</p>
+<ul>
+<li>The Traits version and build from <strong>Traits → About Traits</strong></li>
+<li>The file type you opened or imported</li>
+<li>The exact steps, in order</li>
+<li>A screenshot</li>
+</ul>
+<p>Please do not send videos.</p>
+<p><strong>Traits → Settings… → Advanced</strong> offers <strong>Copy Project Storage Diagnostics</strong> and <strong>Reveal Crash Reports…</strong>. The diagnostics report counts and sizes and leaves out your data.</p></section>
+</div>
+<footer class="colophon"><p>Traits 2026.1 · Directed by W. Leo Smith and Matthew G. Girard, with development assistance from OpenAI Codex and Anthropic Claude.</p></footer></main></div><script>
+(function () {
+  var links = {}, current;
+  document.querySelectorAll('nav.toc a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  if (!('IntersectionObserver' in window)) return;
+  var seen = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting || !links[e.target.id]) return;
+      if (current) current.classList.remove('here');
+      current = links[e.target.id];
+      current.classList.add('here');
+    });
+  }, { rootMargin: '0px 0px -75% 0px' });
+  document.querySelectorAll('section.chapter').forEach(function (s) { seen.observe(s); });
+})();
+</script></body></html>

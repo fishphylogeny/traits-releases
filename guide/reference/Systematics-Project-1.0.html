@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Systematics Project package format 1.0.0 · Traits 2026.1 · Build 251</title><style>
+
+  /* Every color on this page comes from the Traits app icon:
+     background gradient #459598 to #024e5b, aqua tiles #bcf2ed to #6ec4c5,
+     orange tiles #ff9b63 to #eb5820. */
+  :root {
+    --teal-deep: #013a44;
+    --teal-core: #024e5b;
+    --teal-raised: #0a5b68;
+    --teal-line: #2a7781;
+    --teal-light: #459598;
+    --aqua: #6ec4c5;
+    --aqua-pale: #bcf2ed;
+    --ink: #eef8f7;
+    --ink-soft: #cbe6e4;
+    --orange: #ff9b63;
+    --orange-deep: #eb5820;
+    --measure: 46rem;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 1.25rem; }
+  body {
+    margin: 0;
+    background: var(--teal-core);
+    color: var(--ink);
+    font: 1rem/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--aqua-pale); text-underline-offset: 0.18em; }
+  a:hover { color: #ffffff; }
+  a:focus-visible, summary:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 3px; }
+
+  .layout { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); min-height: 100vh; }
+  nav.toc {
+    position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto;
+    padding: 1.5rem 1.25rem 2rem;
+    background: linear-gradient(180deg, var(--rail-top) 0%, var(--teal-core) 62%, var(--teal-deep) 100%);
+    border-right: 1px solid var(--teal-line);
+  }
+  nav.toc .brand { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; }
+  nav.toc .brand img { width: 3rem; height: 3rem; flex: none; filter: drop-shadow(0 2px 6px rgba(1, 40, 48, 0.45)); }
+  nav.toc .brand strong { display: block; font-size: 1.05rem; letter-spacing: 0.01em; }
+  nav.toc .brand span { display: block; font-size: 0.78rem; color: var(--ink-soft); }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+  nav.toc li { counter-increment: toc; }
+  nav.toc li a {
+    display: flex; gap: 0.6rem; padding: 0.3rem 0.5rem; border-radius: 6px;
+    color: var(--ink); text-decoration: none; font-size: 0.92rem; line-height: 1.35;
+  }
+  nav.toc li a::before { content: counter(toc); flex: none; width: 1.3rem; text-align: right; color: var(--aqua-pale); font-variant-numeric: tabular-nums; }
+  nav.toc li a:hover { background: rgba(1, 58, 68, 0.45); }
+  nav.toc li.key a { font-weight: 600; }
+  nav.toc li.key a::after { content: ""; flex: none; align-self: center; width: 0.5rem; height: 0.5rem; border-radius: 2px; background: var(--orange); margin-left: auto; }
+  nav.toc .appendix { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid rgba(188, 242, 237, 0.3); counter-reset: none; }
+  nav.toc .appendix a::before { content: none; }
+  nav.toc .legend { margin-top: 1.25rem; font-size: 0.78rem; color: var(--ink-soft); display: flex; gap: 0.5rem; align-items: center; }
+  nav.toc .legend i { width: 0.5rem; height: 0.5rem; border-radius: 2px; background: var(--orange); flex: none; }
+
+  main { padding: 2.5rem clamp(1.25rem, 4vw, 3.5rem) 5rem; min-width: 0; }
+  main > * { max-width: 64rem; }
+  main > section > *, main > header > *, main > footer > * { max-width: var(--measure); }
+  main > section > h2, main > section > .wide { max-width: none; }
+
+  header.title { margin-bottom: 2.5rem; }
+  header.title .eyebrow { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--aqua-pale); margin: 0 0 0.5rem; }
+  header.title h1 { font-size: clamp(2rem, 4.5vw, 2.9rem); line-height: 1.1; margin: 0 0 0.75rem; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+  header.title .lede { font-size: 1.12rem; color: var(--ink-soft); margin: 0; }
+
+  section { margin-top: 3.25rem; }
+  h2 {
+    font-size: 1.6rem; line-height: 1.2; margin: 0 0 0.9rem; padding-top: 0.9rem;
+    border-top: 2px solid var(--teal-light); font-weight: 700; text-wrap: balance;
+  }
+  h2 .num { color: var(--aqua); font-weight: 600; margin-right: 0.5rem; font-variant-numeric: tabular-nums; }
+  h3 { font-size: 1.14rem; margin: 2rem 0 0.5rem; color: var(--aqua-pale); font-weight: 650; }
+  h4 { font-size: 0.98rem; margin: 1.4rem 0 0.35rem; font-weight: 650; }
+  p { margin: 0 0 0.95rem; }
+  ul, ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+  li { margin-bottom: 0.35rem; }
+  li > ul, li > ol { margin-top: 0.35rem; }
+  strong { font-weight: 650; }
+
+  code, kbd, .path { font-family: var(--mono); font-size: 0.86em; }
+  code, .path { background: rgba(1, 58, 68, 0.75); border: 1px solid var(--teal-line); border-radius: 4px; padding: 0.06em 0.34em; overflow-wrap: anywhere; }
+  kbd {
+    display: inline-block; min-width: 1.55em; text-align: center; white-space: nowrap;
+    background: var(--teal-raised); color: var(--ink);
+    border: 1px solid var(--aqua); border-bottom-width: 2px; border-radius: 5px; padding: 0 0.38em; line-height: 1.45;
+  }
+  .ui { font-weight: 600; color: #ffffff; }
+  .menu { font-weight: 600; color: #ffffff; }
+
+  .table-wrap { overflow-x: auto; margin: 0 0 1.2rem; border: 1px solid var(--teal-line); border-radius: 10px; background: rgba(1, 58, 68, 0.45); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.8rem; border-bottom: 1px solid rgba(69, 149, 152, 0.45); }
+  thead th { background: var(--teal-deep); color: var(--aqua-pale); font-weight: 650; font-size: 0.82rem; letter-spacing: 0.03em; white-space: nowrap; }
+  tbody tr:last-child td, tbody tr:last-child th { border-bottom: 0; }
+  tbody th { font-weight: 650; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .decision, .note, .caution { border-radius: 10px; padding: 1rem 1.15rem 0.3rem; margin: 1.3rem 0 1.4rem; }
+  .decision { background: var(--teal-deep); border: 1px solid var(--orange); border-left-width: 6px; }
+  .decision > .tag, .note > .tag, .caution > .tag { display: block; font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; margin-bottom: 0.4rem; }
+  .decision > .tag { color: var(--orange); }
+  .note { background: var(--teal-raised); border: 1px solid var(--teal-line); }
+  .note > .tag { color: var(--aqua-pale); }
+  .caution { background: var(--teal-deep); border: 1px dashed var(--aqua); }
+  .caution > .tag { color: var(--aqua-pale); }
+  .decision h3, .note h3, .caution h3 { margin-top: 0; }
+
+  .steps { counter-reset: step; list-style: none; padding-left: 0; }
+  .steps > li { counter-increment: step; position: relative; padding-left: 2.4rem; margin-bottom: 0.6rem; }
+  .steps > li::before {
+    content: counter(step); position: absolute; left: 0; top: 0.1rem; width: 1.6rem; height: 1.6rem;
+    border-radius: 50%; background: var(--aqua-pale); color: var(--teal-deep);
+    font-weight: 700; font-size: 0.85rem; text-align: center; line-height: 1.6rem;
+  }
+
+  figure.shot { margin: 1.5rem 0 1.7rem; }
+  figure.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--teal-line); }
+  figure.shot figcaption { font-size: 0.86rem; color: var(--ink-soft); margin-top: 0.5rem; }
+  figure.shot figcaption b { color: var(--ink); font-weight: 650; }
+
+  footer.colophon { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--teal-line); font-size: 0.85rem; color: var(--ink-soft); }
+
+  @media (max-width: 58rem) {
+    .layout { display: block; }
+    nav.toc { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--teal-line); background: linear-gradient(180deg, var(--rail-top) 0%, var(--teal-core) 100%); }
+    nav.toc ol { columns: 2; column-gap: 1rem; }
+    nav.toc li { break-inside: avoid; }
+  }
+  @media (max-width: 34rem) { nav.toc ol { columns: 1; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  /* Paper keeps the teal as ink so a printed copy does not flood the page. */
+  @media print {
+    body { background: #ffffff; color: #111111; font-size: 10.5pt; }
+    .layout { display: block; }
+    nav.toc { position: static; height: auto; background: none; border: 0; padding: 0 0 1rem; }
+    nav.toc .brand span, nav.toc li a, nav.toc .legend { color: #111111; }
+    nav.toc li a::before { color: #024e5b; }
+    main { padding: 0; }
+    main > *, main > section > *, main > header > *, main > footer > * { max-width: none; }
+    a { color: #024e5b; }
+    h2 { border-top-color: #024e5b; break-after: avoid; }
+    h2 .num, h3, header.title .eyebrow { color: #024e5b; }
+    header.title .lede, figure.shot figcaption, footer.colophon { color: #333333; }
+    .ui, .menu, figure.shot figcaption b { color: #000000; }
+    code, .path { background: #eef5f5; border-color: #9cc3c5; }
+    kbd { background: #ffffff; color: #111111; border-color: #024e5b; }
+    .table-wrap { background: none; border-color: #9cc3c5; overflow: visible; }
+    thead th { background: #024e5b; color: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    th, td { border-bottom-color: #c9dedf; }
+    .decision, .note, .caution { background: none; break-inside: avoid; }
+    .decision { border-color: #eb5820; }
+    .decision > .tag { color: #c2410c; }
+    .note, .caution { border-color: #024e5b; }
+    .note > .tag, .caution > .tag { color: #024e5b; }
+    .steps > li::before { background: #024e5b; color: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    figure.shot { break-inside: avoid; }
+  }
+:root { --rail-top: #24747a; }
+main { overflow-wrap: anywhere; }
+nav.toc .brand img { height: 3rem; }
+.skip { position: fixed; inset: .5rem auto auto .5rem; transform: translateY(-180%); padding: .4rem .9rem; background: var(--teal-deep); z-index: 4; }
+.skip:focus { transform: none; }
+.table-wrap { max-width: 100%; }
+thead th { white-space: normal; }
+main.reference { max-width: 55rem; width: 100%; margin: 0 auto; }
+nav.toc .brand { color: inherit; text-decoration: none; }
+nav.toc .related { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(188,242,237,.3); }
+nav.toc .related h2 { all: unset; display: block; margin: 0 .5rem .25rem; font-size: .72rem; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; color: var(--orange); }
+nav.toc .related ul { list-style: none; margin: 0; padding: 0; }
+nav.toc .related li a::before { content: none; }
+nav.toc .related a { color: var(--ink-soft); }
+nav.toc a:focus-visible { outline: 2px solid var(--orange); outline-offset: 1px; }
+@media (min-width: 34.01rem) and (max-width: 58rem) { nav.toc .related ul { columns: 2; column-gap: 1rem; } }
+main.reference h1 { line-height: 1.22; }
+main.reference h2 { margin-top: 2.3rem; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+pre code { border: 0; background: transparent; }
+nav.toc .brand strong { line-height: 1.2; }
+@media screen and (prefers-color-scheme: dark) {
+  :root { --teal-core: #013d47; --teal-deep: #012d35; --teal-raised: #084d57; --rail-top: #1a6269; }
+}
+@media (max-width: 38rem) {
+  table.intake thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  table.intake, table.intake tbody, table.intake tr, table.intake th, table.intake td { display: block; width: 100%; }
+  table.intake tr { padding: .65rem 0; border-bottom: 1px solid var(--teal-line); }
+  table.intake tr > * { padding-block: .1rem; border: 0; }
+  table.intake tbody th { color: var(--orange); }
+  th,td { padding: .45rem; }
+}
+@media (prefers-contrast: more) {
+  :root { --teal-core:#002630; --teal-deep:#001e24; --ink:#fff; --ink-soft:#fff; --teal-line:#bcf2ed; --aqua:#e4ffff; --rail-top:#024e5b; }
+  nav.toc li a { text-decoration:underline; }
+}
+@media print {
+  @page {margin: 16mm 17mm;}
+  nav.toc, .skip { display:none; }
+  body { background:#fff; color:#111; }
+  .layout { min-height:0; }
+  h3, h4 { break-after:avoid; }
+  figure.shot img { max-height: 125mm; object-fit:contain; border:0; }
+  p, li { widows: 2; orphans: 2; }
+  tr { break-inside:avoid; }
+  section { margin-top:2rem; }
+  table.intake tbody th { color:#111; }
+}
+
+figure.shot img[src$="save.png"] {width:auto;max-width:100%;margin-inline:auto;}
+figure.shot figcaption strong {color:var(--ink);}
+@media print {figure.shot figcaption strong {color:#111;}}
+</style></head><body><a class="skip" href="#reading">Skip to content</a><div class="layout"><nav class="toc" aria-label="Contents"><a class="brand" href="#reading"><img src="../assets/traits-icon.png" alt="" width="48" height="48"><div><strong>Traits 2026.1</strong><span>Project format</span></div></a><ol><li><a href="#directory-layout">Directory layout</a></li><li><a href="#canonical-manifest">Canonical manifest</a></li><li><a href="#scientific-records-and-version-changes">Scientific records and version changes</a></li><li><a href="#save-transactions-and-limits">Save transactions and limits</a></li><li><a href="#comparing-changes">Comparing changes</a></li></ol><div class="related"><h2>Also in Traits</h2><ul><li><a href="../getting-started.html">Getting Started</a></li><li><a href="../index.html">User Guide</a></li><li><a href="../help.html">Traits Help</a></li><li><a href="https://github.com/fishphylogeny/traits-releases">Traits on GitHub</a></li></ul></div></nav><main class="reference" id="reading" tabindex="-1"><p class="back"><a href="../index.html#recover-work">← Recover work in the User Guide</a></p><h1>Systematics Project package format 1.0.0</h1>
+<p><strong>Development reference, November 2026.</strong> This edition describes the Traits development writer with raw NEXUS 1.0.0. Published releases that predate the extension can create valid 1.0.0 containers without it. Discover features from the package contents.</p>
+<p>A <code>.sysproject</code> is a directory. On macOS its document type is <code>com.fishphylogeny.systematics-project</code>. Finder can display the directory as one document. On any filesystem a reader can open the children directly. Work with a closed, consistent copy. The public read-only interface for scientific data is <a href="Raw-NEXUS-1.0.html">Raw NEXUS 1.0.0</a>.</p>
+<h2 id="directory-layout">Directory layout</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Relative path</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="row"><code>manifest.json</code></th><td>Canonical routing, identity, and save revision</td></tr>
+<tr><th scope="row"><code>shared/{taxa,taxonomy,references,attachments,provenance}/index.json</code></th><td>Independently versioned shared registries</td></tr>
+<tr><th scope="row"><code>shared/matrix-history/index.json</code></th><td>Matrix history when present</td></tr>
+<tr><th scope="row"><code>modules/&lt;identifier&gt;/module.json</code></th><td>Module descriptor matching its manifest entry</td></tr>
+<tr><th scope="row"><code>modules/com.fishphylogeny.traits/matrix.json</code></th><td>MatrixProject, including matrix core, molecular alignments, tree workspace when present, and Traits-owned project state</td></tr>
+<tr><th scope="row"><code>modules/com.fishphylogeny.traits/molecular-sources/&lt;lowercase-uuid&gt;.original</code></th><td>Byte-exact archived alignment input when present. Its digest is recorded on the associated matrix</td></tr>
+<tr><th scope="row"><code>raw NEXUS/inventory.json</code>, <code>raw NEXUS/v1/…</code></th><td>Optional public, generated scientific interchange. Inventory version selects the reader</td></tr>
+</tbody></table></div>
+<p>The package can include further indexes, sources, run archives, sketches, media, and application-owned files. Treat unknown children as opaque. File extensions alone do not establish their scientific meaning. External media and externally stored analysis results may reside outside the package. A portable archive of an entire project requires those dependencies as well. The recovery directory contains no copies of images.</p>
+<h2 id="canonical-manifest">Canonical manifest</h2>
+<p>The normative field types for this container are in <a href="manifest-1.0.schema.json">the JSON schema</a>. UTF-8 JSON object keys are case-sensitive. UUIDs identify projects, revisions, and scientific records. Compare UUID values independently of letter case. Relative paths use slash separators. Absolute paths, empty components, reverse slashes, dot traversal, and package symlinks are unsafe.</p>
+<p>The required root members are <code>containerFormatVersion</code>, <code>projectID</code>, <code>revisionID</code>, <code>displayName</code>, <code>createdAt</code>, <code>lastSavedAt</code>, <code>lastSavedBy</code>, <code>sharedSchemaVersions</code>, and <code>modules</code>. The writer emits ISO 8601 timestamp strings. The writer object identifies the application and its version. Each entry in the shared schema map is a string. Each module descriptor has an identifier, independent schema version, and path equal to <code>modules/&lt;identifier&gt;/</code>. The descriptor may also include capabilities, minimum reader version, creating application and version, and compatibility metadata. Identifiers must be unique within the module list. Readers preserve unknown object members. An optional predecessor revision UUID links a save to its predecessor. An absent predecessor or the historical explicit JSON null denotes no predecessor.</p>
+<h2 id="scientific-records-and-version-changes">Scientific records and version changes</h2>
+<p>The format has separate container, module, matrix serialization, and public inventory versions. A revision UUID identifies one saved project state. Application build numbers, export versions, and Git commits have different meanings. The compatible development Traits module is 1.7.0 and current MatrixProject version is 23. See <a href="Version-History.html">version history</a>.</p>
+<p>In Traits, the matrix core lists taxa and characters in document order. IDs link cells to taxa and characters. A non-string-key Swift dictionary may encode as alternating key/value array elements. Cell kinds distinguish single, uncertain, polymorphic, inapplicable, and missing states. Each molecular matrix stores an independent ordered list of aligned sequence records, stable IDs, alphabet, and source linkage. Library trees can embed a base64-encoded versioned JSON tree record. Root orientation and scientific rootedness are separate. Support values have typed meanings, targets, and provenance. The public guide explains the stable projection for consumers that do not implement these application models.</p>
+<p>Only read or update a module with a supported schema. Current package writers reject unsupported container versions. Traits checks the owned module&#x27;s version, opens compatible older data, and updates on an authorized save. Preserve other applications’ modules, unknown data, and exact original bytes. No format reader should change source files simply by opening them. A later format edition must document incompatible assumptions and migrations before distribution.</p>
+<h3 id="optional-built-in-parsimony-run-records">Optional built-in parsimony run records</h3>
+<p>The Traits development writer can add <code>shared/analysis-runs/&lt;lowercase-run-uuid&gt;/builtin-parsimony.json</code> with integer <code>schemaVersion</code> 1. Its paired <code>settings.json</code> records the starting configuration. A finished engine invocation can add <code>result.json</code> with the frozen scoring matrix, resolved settings, progress, lengths, and indexed Newick trees. When at least one tree was retained, <code>retained.nex</code> contains the translated tree set. The summary identifies status, dates, input dimensions, best length when available, retained count, and linked project tree roles. Consensus summaries are derived from the retained set. Readers can preserve an unfamiliar run directory opaquely. An incomplete receipt can be the last saved state of an interrupted search.</p>
+<h2 id="save-transactions-and-limits">Save transactions and limits</h2>
+<p>The writer starts from the opened inventory, applies owned or explicitly authorized updates, regenerates recovery files from the assembled snapshot, stages a complete package on the destination volume, validates it, and performs the coordinated replacement. A failed resource check or staged validation leaves the destination intact. The initial project fingerprint protects the normal in-place save against external revisions. The recovery folder and canonical records therefore describe the same write by a participating writer. An older writer can copy an existing extension without refreshing it. Readers with access to canonical files can verify the source digests in the inventory.</p>
+<p>Default safety ceilings are 16 MiB for the manifest, 512 MiB per package child, 100,000 children, and 2 GiB total child-file bytes. These limits govern admission to the current writers. Generated recovery data counts toward them. External dependencies are outside this byte total.</p>
+<h2 id="comparing-changes">Comparing changes</h2>
+<p>Close the project or take a consistent snapshot before comparing directories. Compare <code>raw NEXUS/v1</code> and its inventory for scientific changes. Check the canonical indexes for metadata outside the projection. A changed revision UUID or save time by itself has no biological meaning. Stable UUID-based filenames make renames and duplicate titles reviewable. A Git diff of two text snapshots can be useful. Saving a project does not initialize Git, make a commit, or publish data.</p><footer><a href="Systematics-Project-1.0.md">Markdown source</a> · <a href="Version-History.html">Format history</a></footer></main></div></body></html>

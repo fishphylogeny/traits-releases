@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "org.fishphylogeny.raw-nexus"
+    },
+    "version": {
+      "const": "1.0.0"
+    },
+    "projectID": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "moduleVersions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "sourceSHA256": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "alignment",
+              "morphology",
+              "tree"
+            ]
+          },
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^v1/[a-z-]+/[a-f0-9-]{36}\\.nex$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "metadataPath": {
+            "type": "string",
+            "pattern": "^v1/[a-z-]+/[a-f0-9-]{36}\\.json$"
+          },
+          "metadataSHA256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "kind",
+          "id",
+          "name",
+          "source",
+          "path",
+          "sha256",
+          "metadataPath",
+          "metadataSHA256",
+          "notes"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "omissions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "source",
+          "reason"
+        ],
+        "additionalProperties": true
+      }
+    }
+  },
+  "required": [
+    "format",
+    "version",
+    "projectID",
+    "moduleVersions",
+    "sourceSHA256",
+    "entries",
+    "omissions"
+  ],
+  "additionalProperties": true
+}
