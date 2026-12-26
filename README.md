@@ -1,4 +1,4 @@
-<img align="right" src="guide/assets/traits-icon.png" width="66" alt="Traits app icon">
+<img align="right" src="screenshots/traits-icon.png" width="66" alt="Traits app icon">
 
 # Traits for Mac
 
@@ -12,7 +12,7 @@ Intel Macs are unsupported.
 
 > **First release pending.** The download link will work once the first verified ZIP is published.
 
-[Getting Started](guide/Traits-Getting-Started.md) · [User Guide](guide/Traits-User-Guide.md) · [Help](guide/Traits-Help.md) · [What’s new](CHANGELOG.md#traits-20261-build-252) · [Version history](VERSIONS.md) · [Cite Traits](#cite-traits)
+[Getting started](INSTALL.md#try-the-example-to-start) · [What’s new](CHANGELOG.md#traits-20261-build-252) · [Version history](VERSIONS.md) · [Cite Traits](#cite-traits)
 
 ## Why did we create Traits?
 
@@ -24,11 +24,11 @@ In the sample, a score of **0** for the basihyal of *Icelinus quadriseriatus* me
 
 | **Matrix** · Read the selected score and state definition | **Coding** · Score characters from a known specimen and compare taxa |
 | --- | --- |
-| [![Matrix with the basihyal score selected for Icelinus quadriseriatus](guide/images/matrix-score.png)](guide/images/matrix-score.png) | [![Coding with Icelinus quadriseriatus, specimen SIO 63-731 assigned, and Leptocottus armatus as the comparison taxon](guide/images/coding.png)](guide/images/coding.png) |
+| [![Matrix with the basihyal score selected for Icelinus quadriseriatus](screenshots/matrix-score.png)](screenshots/matrix-score.png) | [![Coding with Icelinus quadriseriatus, specimen SIO 63-731 assigned, and Leptocottus armatus as the comparison taxon](screenshots/coding.png)](screenshots/coding.png) |
 | **Evidence** · Inspect the specimen record and image | **Gallery** · Organize and document specimen photographs |
-| [![Evidence for the same cell, including a photograph of the gill arches](guide/images/evidence.png)](guide/images/evidence.png) | [![Gallery displaying a cleared-and-stained Icelinus specimen alongside its assignment and image metadata](guide/images/gallery.png)](guide/images/gallery.png) |
+| [![Evidence for the same cell, including a photograph of the gill arches](screenshots/evidence.png)](screenshots/evidence.png) | [![Gallery displaying a cleared-and-stained Icelinus specimen alongside its assignment and image metadata](screenshots/gallery.png)](screenshots/gallery.png) |
 | **DNA** · Inspect aligned sequences alongside morphological data | **Tree** · See where characters change |
-| [![DNA workspace displaying the Icelinus demonstration COI alignment](guide/images/dna-coi.png)](guide/images/dna-coi.png) | [![Cladogram with character changes numbered along its branches](guide/images/tree-optimization.png)](guide/images/tree-optimization.png) |
+| [![DNA workspace displaying the Icelinus demonstration COI alignment](screenshots/dna-coi.png)](screenshots/dna-coi.png) | [![Cladogram with character changes numbered along its branches](screenshots/tree-optimization.png)](screenshots/tree-optimization.png) |
 
 ## Cite Traits
 
@@ -36,10 +36,12 @@ If you find Traits useful in your research, please cite the version you used.
 
 > Smith, W. L., and M. G. Girard. 2026. *Traits* (version 2026.1) [software]. Lawrence, Kansas, USA. <https://github.com/fishphylogeny/traits-releases>
 
-Give the exact build and the versions of any external programs in your methods. For built-in parsimony, cite the [methods you used](guide/Traits-User-Guide.md#citing-built-in-parsimony). [Version history](VERSIONS.md) pairs each release with its guide.
+Give the exact build and the versions of any external programs in your methods. For built-in parsimony, cite the relevant methods listed in the app’s About window and User Guide. See [Version history](VERSIONS.md) for archived builds.
 
 ## People and support
 
 Directed by [W. Leo Smith](https://www.fishphylogeny.com) and [Matthew G. Girard](https://www.mgirard.fish/), with development assistance from OpenAI Codex and Anthropic Claude.
 
-[Report a problem](guide/Traits-Help.md#what-to-include) · [Read the guide offline](INSTALL.md#read-the-guide-offline) · [Project format](guide/reference/Systematics-Project-1.0.md) · [Raw NEXUS](guide/reference/Raw-NEXUS-1.0.md)
+The complete illustrated User Guide, Getting Started guide, and Help are included within Traits and work offline. Open them from the **Help** menu; they match the installed version.
+
+[Report a problem](INSTALL.md#report-a-problem) · [Installation and requirements](INSTALL.md)

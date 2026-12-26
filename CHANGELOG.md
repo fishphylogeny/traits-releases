@@ -9,6 +9,6 @@
 - **Follow a score back to its evidence.** Keep discrete character definitions, observations, specimens, photographs, and citations together in a Systematics Project.
 - **Examine a phylogeny.** Open a tree on its own, browse a collection, or map characters from your matrix onto the tree.
 - **Analyze and share.** Work with morphological and molecular data, run built-in parsimony or connect IQ-TREE or PAUP\*, and choose result trees to keep. Export trees, NEXUS matrices, and illustrated figures.
-- **Learn with a practice copy.** Follow the illustrated guide using the bundled *Icelinus* project and save your own copy.
+- **Learn with a practice copy.** Follow the in-app illustrated guide using the bundled *Icelinus* project and save your own copy.
 
-[Installation and requirements](INSTALL.md) · [Getting Started](guide/Traits-Getting-Started.md) · [Back to the Traits README](README.md)
+[Installation and requirements](INSTALL.md) · [Getting started](INSTALL.md#try-the-example-to-start) · [Back to the Traits README](README.md)
