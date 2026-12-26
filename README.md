@@ -14,11 +14,9 @@ Intel Macs are unsupported.
 
 [Getting Started](guide/Traits-Getting-Started.md) · [User Guide](guide/Traits-User-Guide.md) · [Help](guide/Traits-Help.md) · [What’s new](CHANGELOG.md#traits-20261-build-251) · [Version history](VERSIONS.md) · [Cite Traits](#cite-traits)
 
-## Why Traits?
+## Why did we create Traits?
 
-What did you see, and which specimen did you score? When a matrix, field notes, and photographs live in separate files, even the person who made the observation can have trouble answering that question years later.
-
-We designed Traits for systematists, comparative anatomists, paleontologists, evolutionary biologists, and students working with specimens and published observations. A score can travel with its definition, evidence, and history, so a colleague can check it or revisit the interpretation as new material becomes available.
+Morphological data collection is increasingly important in a phylogenomic world, but the software to facilitate and store this information has lagged behind. We designed Traits to close the gap between sophisticated software for molecular data and software that accommodates both morphological and molecular analyses. Traits is opinionated software focused on coding, storing, and analyzing morphological and other categorical features alone or in concert with DNA sequence data. The program allows researchers to define characters and character states, score and image features, document who made each observation and its source (e.g., a specimen catalog number or previously published observation), conduct phylogenetic analyses, and reconstruct and interpret character evolution. Traits is designed for systematists, comparative anatomists, paleontologists, and evolutionary biologists.
 
 ## Inside the practice project
 
