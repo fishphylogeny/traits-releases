@@ -25,8 +25,10 @@ In the sample, a score of **0** for the basihyal of *Icelinus quadriseriatus* me
 | **Matrix** · Read the selected score and state definition | **Coding** · Score characters from a known specimen and compare taxa |
 | --- | --- |
 | [![Matrix with the basihyal score selected for Icelinus quadriseriatus](guide/images/matrix-score.png)](guide/images/matrix-score.png) | [![Coding with Icelinus quadriseriatus, specimen SIO 63-731 assigned, and Leptocottus armatus as the comparison taxon](guide/images/coding.png)](guide/images/coding.png) |
-| **Evidence** · Inspect the specimen record and image | **Tree** · See where characters change |
-| [![Evidence for the same cell, including a photograph of the gill arches](guide/images/evidence.png)](guide/images/evidence.png) | [![Cladogram with character changes numbered along its branches](guide/images/tree-optimization.png)](guide/images/tree-optimization.png) |
+| **Evidence** · Inspect the specimen record and image | **Gallery** · Organize and document specimen photographs |
+| [![Evidence for the same cell, including a photograph of the gill arches](guide/images/evidence.png)](guide/images/evidence.png) | [![Gallery displaying a cleared-and-stained Icelinus specimen alongside its assignment and image metadata](guide/images/gallery.png)](guide/images/gallery.png) |
+| **DNA** · Inspect aligned sequences alongside morphological data | **Tree** · See where characters change |
+| [![DNA workspace displaying the Icelinus demonstration COI alignment](guide/images/dna-coi.png)](guide/images/dna-coi.png) | [![Cladogram with character changes numbered along its branches](guide/images/tree-optimization.png)](guide/images/tree-optimization.png) |
 
 ## Cite Traits
 
