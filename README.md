@@ -38,6 +38,6 @@ Give the exact build and the versions of any external programs in your methods. 
 
 ## People and support
 
-Directed by [W. Leo Smith](https://www.fishphylogeny.com/lab) and [Matthew G. Girard](https://www.mgirard.fish/), with development assistance from OpenAI Codex and Anthropic Claude.
+Directed by [W. Leo Smith](https://www.fishphylogeny.com) and [Matthew G. Girard](https://www.mgirard.fish/), with development assistance from OpenAI Codex and Anthropic Claude.
 
 [Report a problem](guide/Traits-Help.md#what-to-include) · [Read the guide offline](INSTALL.md#read-the-guide-offline) · [Project format](guide/reference/Systematics-Project-1.0.md) · [Raw NEXUS](guide/reference/Raw-NEXUS-1.0.md)
