@@ -28,15 +28,6 @@ In the sample, a score of **0** for the basihyal of *Icelinus quadriseriatus* me
 | **Tree** · See where characters change | **Atlas** · Arrange specimen images into a figure |
 | [![Cladogram with character changes numbered along its branches](guide/images/tree-optimization.png)](guide/images/tree-optimization.png) | [![Atlas showing four labeled anatomical panels and figure settings](guide/images/atlas.png)](guide/images/atlas.png) |
 
-## What you can do
-
-- **Score discrete characters.** Define states, pick a state or type its number, and distinguish polymorphism, uncertainty, missing data, and inapplicability.
-- **Document observations.** Connect a score to a specimen, preparation, reference, photograph, or note. Check where evidence is still missing.
-- **Explore trees.** Open Newick or NEXUS directly, reroot a tree, map characters, and export the selected tree.
-- **Work with DNA.** Import alignments, check taxon matches, and review partitions for analyses that combine DNA and morphology.
-- **Run searches.** Use built-in parsimony or a separate installation of IQ-TREE or PAUP\*. Review the run and choose which trees to add.
-- **Share your work.** Assemble figures in Atlas, export a matrix as NEXUS, or make a portable project with embedded images.
-
 ## Cite Traits
 
 If you find Traits useful in your research, please cite the version you used.
