@@ -24,4 +24,4 @@ Each downloadable app includes the documentation matching its build.
 
 There are no earlier public versions. As new versions appear, this archive will retain each release alongside its original release notes and checksum.
 
-[Maintaining the archive](MAINTAINING.md) · [Back to the Traits README](README.md)
+[Back to the Traits README](README.md)
