@@ -4,10 +4,6 @@
 
 **Traits 2026.1, build 252, is awaiting its first release.** These steps apply once the download is available.
 
-## Check your Mac
-
-Choose **Apple menu → About This Mac**. Traits requires an Apple silicon Mac running macOS 14 Sonoma or later. Intel Macs are unsupported. Large alignments and simultaneous searches can use considerable memory. On a Mac with 8 GB, begin with the example and run one search at a time.
-
 ## Install the app
 
 1. Download [Traits-macOS-arm64.zip](https://github.com/fishphylogeny/traits-releases/releases/latest/download/Traits-macOS-arm64.zip) or choose a specific build in [Version history](VERSIONS.md). The automatically generated GitHub source archives contain this documentation.
@@ -29,5 +25,9 @@ You can edit matrices, open trees, and use built-in parsimony without an externa
 In the app, choose **Help → Traits User Guide**, **Getting Started**, or **Traits Help**. **Help → Traits on GitHub** opens this repository in your browser.
 
 For a separate copy, check the version and build in **Traits → About Traits**. Find that build in [Version history](https://github.com/fishphylogeny/traits-releases/blob/main/VERSIONS.md) and choose **Offline guide ZIP**. Unzip the documentation, keep the `guide` folder together, and open `guide/index.html` in your browser. The text, screenshots, and local references work offline. Links to external publications and GitHub need an internet connection.
+
+## Check your Mac
+
+Choose **Apple menu → About This Mac**. Traits requires an Apple silicon Mac running macOS 14 Sonoma or later. Intel Macs are unsupported. Large alignments and simultaneous searches can use considerable memory. On a Mac with 8 GB, begin with the example and run one search at a time.
 
 [Report a problem](guide/Traits-Help.md#what-to-include) · [Back to the Traits README](README.md)
