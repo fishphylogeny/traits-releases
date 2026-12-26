@@ -24,9 +24,7 @@ To bring in your own data, choose **Open Tree…** or **Open Matrix…** in Welc
 
 You can edit matrices, open trees, and use built-in parsimony without an external program. If you use IQ-TREE or PAUP\*, install it separately and select the executable under **Traits → Settings… → Analysis**.
 
-For the **bundled example**, use IQ-TREE 3.1.4 for COI. For its small morphological matrix, use IQ-TREE 2.4.0 with **Custom search**, one search, branch support off, and **Split by State Count**. IQ-TREE 3.1.4 can stop on those small partitions. Review the [sampling and model instructions](guide/Traits-User-Guide.md#practice-searches-with-the-bundled-example) before starting.
-
-## Read the guide offline
+## Read the guide offline or in the application
 
 In the app, choose **Help → Traits User Guide**, **Getting Started**, or **Traits Help**. **Help → Traits on GitHub** opens this repository in your browser.
 
