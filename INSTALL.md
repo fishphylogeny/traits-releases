@@ -10,23 +10,19 @@
 2. Open the downloaded ZIP in Finder. Move **Traits.app** to **Applications** and open it there.
 3. Choose **Traits → About Traits** to confirm the version and build. You can compare the ZIP’s SHA-256 checksum with the one on that build’s release page.
 
-## Try the example
+## Try the example to start
 
 Choose **Help → Open Bundled Sample Project**. The practice copy includes eight taxa, ten characters, two DNA alignments, six images, and a tree. Choose **File → Save** and pick a folder to keep your own copy. Follow [Getting Started](guide/Traits-Getting-Started.md) to score a character or inspect the evidence.
 
 To bring in your own data, choose **Open Tree…** or **Open Matrix…** in Welcome. A regular Save As preserves links to external images. To take those images with you, use **Export Portable Copy…** in Gallery while the originals are available.
 
-## Optional analysis programs
-
-You can edit matrices, open trees, and use built-in parsimony without an external program. If you use IQ-TREE or PAUP\*, install it separately and select the executable under **Traits → Settings… → Analysis**.
-
-## Read the guide offline or in the application
+## Read the guide
 
 In the app, choose **Help → Traits User Guide**, **Getting Started**, or **Traits Help**. **Help → Traits on GitHub** opens this repository in your browser.
 
 For a separate copy, check the version and build in **Traits → About Traits**. Find that build in [Version history](https://github.com/fishphylogeny/traits-releases/blob/main/VERSIONS.md) and choose **Offline guide ZIP**. Unzip the documentation, keep the `guide` folder together, and open `guide/index.html` in your browser. The text, screenshots, and local references work offline. Links to external publications and GitHub need an internet connection.
 
-## Check your Mac
+## If you have problems running the software, make sure your Mac is compatible
 
 Choose **Apple menu → About This Mac**. Traits requires an Apple silicon Mac running macOS 14 Sonoma or later. Intel Macs are unsupported. Large alignments and simultaneous searches can use considerable memory. On a Mac with 8 GB, begin with the example and run one search at a time.
 
