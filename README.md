@@ -1,4 +1,4 @@
-<img align="right" src="guide/assets/traits-icon.png" width="88" alt="Traits app icon">
+<img align="right" src="guide/assets/traits-icon.png" width="66" alt="Traits app icon">
 
 # Traits for Mac
 
