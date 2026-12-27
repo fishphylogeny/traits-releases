@@ -8,17 +8,20 @@ To reproduce an analysis, use the version and build in **Traits → About Traits
 
 ### Traits 2026.1 (build 252)
 
-| Item | Status |
+| Item | Details |
 | --- | --- |
-| Availability | Pending qualification. No release or tag has been published. |
-| Release date | To be announced |
+| Release | [Traits 2026.1 (build 252)](https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build252) · [What’s new](CHANGELOG.md#traits-20261-build-252) |
+| Release date | 27 December 2026 |
 | Requirements | Apple silicon only, macOS 14 Sonoma or later. Intel Macs are unsupported. |
-| Documentation | Included in the app’s Help menu; no separate download. |
-| Planned tag | `v2026.1-build252` |
-| Planned release page | `https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build252` |
-| Application | `Traits-macOS-arm64.zip` · Size and SHA-256 pending verification of the final ZIP |
+| Documentation | Open **Help → Traits User Guide** in the app. |
+| Tag | `v2026.1-build252` |
+| Application | [Traits-macOS-arm64.zip](https://github.com/fishphylogeny/traits-releases/releases/download/v2026.1-build252/Traits-macOS-arm64.zip) · 34,610,593 bytes · Signed and notarized |
 
-Each downloadable app includes the documentation matching its build.
+**SHA-256 for this ZIP**
+
+`6baae5c1156cf0581790191d9b64fc7fb17bc013e280b12e88fc10fd2fc770b3`
+
+> Smith, W. L., and M. G. Girard. 2026. *Traits* (version 2026.1) [software]. Lawrence, Kansas, USA. <https://github.com/fishphylogeny/traits-releases>
 
 ## Earlier versions
 

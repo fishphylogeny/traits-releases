@@ -2,7 +2,7 @@
 
 [Traits README](README.md) · [Version history](VERSIONS.md)
 
-**Traits 2026.1, build 252, is awaiting its first release.** These steps apply once the download is available.
+**[Traits 2026.1, build 252](https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build252)** requires an Apple silicon Mac running macOS 14 Sonoma or later.
 
 ## Install the app
 

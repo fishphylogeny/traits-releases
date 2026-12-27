@@ -10,7 +10,7 @@ Intel Macs are unsupported.
 
 **[Download the latest Traits for Mac](https://github.com/fishphylogeny/traits-releases/releases/latest/download/Traits-macOS-arm64.zip)** · [Installation](INSTALL.md) · [All releases](https://github.com/fishphylogeny/traits-releases/releases)
 
-> **First release pending (uploaded 27 December 2026).** The download link will work once the first verified ZIP is published.
+[Released 27 December 2026](https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build252) · Signed and notarized · 34.6 MB · [Verify the download](VERSIONS.md#traits-20261-build-252)
 
 [Getting started](INSTALL.md#try-the-example-to-start) · [What’s new](CHANGELOG.md#traits-20261-build-252) · [Version history](VERSIONS.md) · [Cite Traits](#cite-traits)
 
