@@ -14,7 +14,7 @@
 
 Choose **Help → Open Bundled Sample Project**. The practice copy includes eight taxa, ten characters, two DNA alignments, six images, and a tree. Choose **File → Save** and pick a folder to keep your own copy. Choose **Help → Getting Started** to score a character or inspect the evidence.
 
-To bring in your own data, choose **Open Tree…** or **Open Matrix…** in Welcome. A regular Save As preserves links to external images. To take those images with you, use **Export Portable Copy…** in Gallery while the originals are available.
+To bring in your own data, choose **Open Tree…** or **Open Matrix…** in Welcome.
 
 ## Read the guide
 
