@@ -22,13 +22,38 @@ Morphological data collection is increasingly important in a phylogenomic world,
 
 Select any screenshot for the full-size view.
 
-| **Matrix** · Read the selected score and state definition | **Coding** · Score characters from a known specimen and compare taxa |
-| --- | --- |
-| [![Matrix with the basihyal score selected for Icelinus quadriseriatus](screenshots/matrix-score.png)](screenshots/matrix-score.png) | [![Coding with Icelinus quadriseriatus, specimen SIO 63-731 assigned, and Leptocottus armatus as the comparison taxon](screenshots/coding.png)](screenshots/coding.png) |
-| **Evidence** · Inspect the specimen record and image | **Gallery** · Organize and document specimen photographs |
-| [![Evidence for the same cell, including a photograph of the gill arches](screenshots/evidence.png)](screenshots/evidence.png) | [![Gallery displaying a cleared-and-stained Icelinus specimen alongside its assignment and image metadata](screenshots/gallery.png)](screenshots/gallery.png) |
-| **DNA** · Inspect aligned sequences alongside morphological data | **Tree** · See where characters change |
-| [![DNA workspace displaying the Icelinus demonstration COI alignment](screenshots/dna-coi.png)](screenshots/dna-coi.png) | [![Cladogram with character changes numbered along its branches](screenshots/tree-optimization.png)](screenshots/tree-optimization.png) |
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Matrix</strong><br>Read the selected score and state definition<br>
+      <a href="screenshots/matrix-score.png"><img src="screenshots/matrix-score.png" width="340" height="211" alt="Matrix with the basihyal score selected for Icelinus quadriseriatus"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Coding</strong><br>Score characters from a known specimen and compare taxa<br>
+      <a href="screenshots/coding.png"><img src="screenshots/coding.png" width="340" height="211" alt="Coding with Icelinus quadriseriatus, specimen SIO 63-731 assigned, and Leptocottus armatus as the comparison taxon"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Evidence</strong><br>Inspect the specimen record and image<br>
+      <a href="screenshots/evidence.png"><img src="screenshots/evidence.png" width="340" height="211" alt="Evidence for the same cell, including a photograph of the gill arches"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Gallery</strong><br>Organize and document specimen photographs<br>
+      <a href="screenshots/gallery.png"><img src="screenshots/gallery.png" width="340" height="211" alt="Gallery displaying a cleared-and-stained Icelinus specimen alongside its assignment and image metadata"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>DNA</strong><br>Inspect aligned sequences alongside morphological data<br>
+      <a href="screenshots/dna-coi.png"><img src="screenshots/dna-coi.png" width="340" height="211" alt="DNA workspace displaying the Icelinus demonstration COI alignment"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Tree</strong><br>See where characters change<br>
+      <a href="screenshots/tree-optimization.png"><img src="screenshots/tree-optimization.png" width="340" height="211" alt="Cladogram with character changes numbered along its branches"></a>
+    </td>
+  </tr>
+</table>
 
 ## Cite Traits
 
