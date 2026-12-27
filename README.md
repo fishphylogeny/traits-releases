@@ -20,7 +20,7 @@ Morphological data collection is increasingly important in a phylogenomic world,
 
 ## Inside the practice project
 
-In the sample, a score of **0** for the basihyal of *Icelinus quadriseriatus* means **absent**. Follow that cell to the photograph of the cleared and stained specimen. Select any screenshot for the full-size view.
+Select any screenshot for the full-size view.
 
 | **Matrix** · Read the selected score and state definition | **Coding** · Score characters from a known specimen and compare taxa |
 | --- | --- |
