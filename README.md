@@ -24,34 +24,28 @@ Select any screenshot for the full-size view.
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>Matrix</strong><br>Read the selected score and state definition<br>
-      <a href="screenshots/matrix-score.png"><img src="screenshots/matrix-score.png" width="340" height="211" alt="Matrix with the basihyal score selected for Icelinus quadriseriatus"></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>Coding</strong><br>Score characters from a known specimen and compare taxa<br>
-      <a href="screenshots/coding.png"><img src="screenshots/coding.png" width="340" height="211" alt="Coding with Icelinus quadriseriatus, specimen SIO 63-731 assigned, and Leptocottus armatus as the comparison taxon"></a>
-    </td>
+    <td width="50%" align="center" valign="top"><strong>Matrix</strong><br>Read the selected score and state definition</td>
+    <td width="50%" align="center" valign="top"><strong>Coding</strong><br>Score characters from a known specimen and compare taxa</td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>Evidence</strong><br>Inspect the specimen record and image<br>
-      <a href="screenshots/evidence.png"><img src="screenshots/evidence.png" width="340" height="211" alt="Evidence for the same cell, including a photograph of the gill arches"></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>Gallery</strong><br>Organize and document specimen photographs<br>
-      <a href="screenshots/gallery.png"><img src="screenshots/gallery.png" width="340" height="211" alt="Gallery displaying a cleared-and-stained Icelinus specimen alongside its assignment and image metadata"></a>
-    </td>
+    <td width="50%" align="center"><a href="screenshots/matrix-score.png"><img src="screenshots/matrix-score.png" width="340" height="211" alt="Matrix with the basihyal score selected for Icelinus quadriseriatus"></a></td>
+    <td width="50%" align="center"><a href="screenshots/coding.png"><img src="screenshots/coding.png" width="340" height="211" alt="Coding with Icelinus quadriseriatus, specimen SIO 63-731 assigned, and Leptocottus armatus as the comparison taxon"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>DNA</strong><br>Inspect aligned sequences alongside morphological data<br>
-      <a href="screenshots/dna-coi.png"><img src="screenshots/dna-coi.png" width="340" height="211" alt="DNA workspace displaying the Icelinus demonstration COI alignment"></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>Tree</strong><br>See where characters change<br>
-      <a href="screenshots/tree-optimization.png"><img src="screenshots/tree-optimization.png" width="340" height="211" alt="Cladogram with character changes numbered along its branches"></a>
-    </td>
+    <td width="50%" align="center" valign="top"><strong>Evidence</strong><br>Inspect the specimen record and image</td>
+    <td width="50%" align="center" valign="top"><strong>Gallery</strong><br>Organize and document specimen photographs</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="screenshots/evidence.png"><img src="screenshots/evidence.png" width="340" height="211" alt="Evidence for the same cell, including a photograph of the gill arches"></a></td>
+    <td width="50%" align="center"><a href="screenshots/gallery.png"><img src="screenshots/gallery.png" width="340" height="211" alt="Gallery displaying a cleared-and-stained Icelinus specimen alongside its assignment and image metadata"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><strong>DNA</strong><br>Inspect aligned sequences alongside morphological data</td>
+    <td width="50%" align="center" valign="top"><strong>Tree</strong><br>See where characters change</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="screenshots/dna-coi.png"><img src="screenshots/dna-coi.png" width="340" height="211" alt="DNA workspace displaying the Icelinus demonstration COI alignment"></a></td>
+    <td width="50%" align="center"><a href="screenshots/tree-optimization.png"><img src="screenshots/tree-optimization.png" width="340" height="211" alt="Cladogram with character changes numbered along its branches"></a></td>
   </tr>
 </table>
 
