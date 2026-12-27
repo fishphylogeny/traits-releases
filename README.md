@@ -36,12 +36,10 @@ If you find Traits useful in your research, please cite the version you used.
 
 > Smith, W. L., and M. G. Girard. 2026. *Traits* (version 2026.1) [software]. Lawrence, Kansas, USA. <https://github.com/fishphylogeny/traits-releases>
 
-Give the exact build and the versions of any external programs in your methods. For built-in parsimony, cite the relevant methods listed in the app’s About window and User Guide. See [Version history](VERSIONS.md) for archived builds.
+See [Version history](VERSIONS.md) for archived builds.
 
 ## People and support
 
 Directed by [W. Leo Smith](https://www.fishphylogeny.com) and [Matthew G. Girard](https://www.mgirard.fish/), with development assistance from OpenAI Codex and Anthropic Claude.
-
-The complete illustrated User Guide, Getting Started guide, and Help are included within Traits and work offline. Open them from the **Help** menu; they match the installed version.
 
 [Report a problem](INSTALL.md#report-a-problem) · [Installation and requirements](INSTALL.md)
