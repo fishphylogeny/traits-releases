@@ -10,6 +10,10 @@
 2. Open the downloaded ZIP in Finder. Move **Traits.app** to **Applications** and open it there.
 3. Choose **Traits → About Traits** to confirm the version and build. You can compare the ZIP’s SHA-256 checksum with the one on that build’s release page.
 
+## Project format compatibility
+
+The upcoming Traits 2026.2 (build 253) is not yet available for download. **Project compatibility:** Traits 2026.1 (build 252) and earlier Traits betas do not open projects converted to the new compact project format (container version 2). Traits 2026.2 can still open existing legacy-format projects. Use **File → Update Project as Copy** to convert a project without overwriting its original; keep the complete legacy-format original or verified backup if you need to return to an older version. The `.sysproject` extension alone does not identify the format, and changing a filename does not convert it.
+
 ## Try the example to start
 
 Choose **Help → Open Bundled Sample Project**. The practice copy includes eight taxa, ten characters, two DNA alignments, six images, and a tree. Choose **File → Save** and pick a folder to keep your own copy. Choose **Help → Getting Started** to score a character or inspect the evidence.
