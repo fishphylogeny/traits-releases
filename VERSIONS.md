@@ -4,6 +4,21 @@
 
 To reproduce an analysis, use the version and build in **Traits → About Traits**. Choose that build’s release page for the original download, checksum, and release notes. The matching documentation is included in the application. The latest download can change as new versions appear.
 
+## Upcoming release candidate
+
+### Traits 2026.2 (build 253)
+
+| Item | Details |
+| --- | --- |
+| Status | Candidate; distribution signing and notarization not complete; not yet available to download. |
+| Notes | [Release-candidate notes](CHANGELOG.md#traits-20262-build-253-release-candidate) |
+| Requirements | Apple silicon only, macOS 14 Sonoma or later. Intel Macs are unsupported. |
+| Project formats | Read existing legacy projects; optionally update as a copy to compact container version 2. |
+
+**Project compatibility:** Traits 2026.1 (build 252) and earlier Traits betas do not open projects converted to the new compact project format (container version 2). Traits 2026.2 can still open existing legacy-format projects. Use **File → Update Project as Copy** to convert a project without overwriting its original; keep the complete legacy-format original or verified backup if you need to return to an older version. The `.sysproject` extension alone does not identify the format, and changing a filename does not convert it.
+
+The released 2026.1 installer and checksum below remain unchanged until a new signed and notarized build is published.
+
 ## First release
 
 ### Traits 2026.1 (build 252)
