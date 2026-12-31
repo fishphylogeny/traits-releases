@@ -2,6 +2,15 @@
 
 [Traits README](README.md) · [Version history](VERSIONS.md) · [All releases](https://github.com/fishphylogeny/traits-releases/releases)
 
+## Traits 2026.2 (build 253) release candidate
+
+**Not yet released.** The current public download is still 2026.1 (build 252).
+
+- **Compact projects.** An explicit update-as-copy workflow introduces a more compact on-disk project container while retaining scientific data, evidence, and project history. The original project and a verified complete legacy backup provide a way back to an older version.
+- **Project integrity.** The new project format preserves historical checkpoints and independent NEXUS backups of representable data. Cancellation, crash recovery, and safe refusal of unsupported file formats were tested on disposable projects.
+
+**Project compatibility:** Traits 2026.1 (build 252) and earlier Traits betas do not open projects converted to the new compact project format (container version 2). Traits 2026.2 can still open existing legacy-format projects. Use **File → Update Project as Copy** to convert a project without overwriting its original; keep the complete legacy-format original or verified backup if you need to return to an older version. The `.sysproject` extension alone does not identify the format, and changing a filename does not convert it.
+
 ## Traits 2026.1 (build 252)
 
 **Initial release · 27 December 2026** · [Release notes](https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build252) · [Download this build](https://github.com/fishphylogeny/traits-releases/releases/download/v2026.1-build252/Traits-macOS-arm64.zip)
