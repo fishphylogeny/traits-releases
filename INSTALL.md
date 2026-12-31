@@ -12,7 +12,7 @@
 
 ## Project format compatibility
 
-The upcoming Traits 2026.2 (build 255) is not yet available for download. **Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and the earlier 2026.2 test builds 253 and 254 cannot open projects created or upgraded to the new resilient compact format (container 2.1.1). Build 255 continues to read and write existing legacy and earlier compact formats. Upgrading is an explicit, separate-copy operation; retain the original or a verified complete backup if you need to return to an older version. Later edits in the upgraded copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
+The upcoming Traits 2026.2 (build 256) is not yet available for download. **Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and internal 2026.2 test builds 253 and 254 cannot open projects in the new resilient compact format (container 2.1.1). Newly created projects in build 256 save in 2.1.1 by default. Existing public legacy 1.0 projects retain their format on ordinary Save and Save As; the earlier compact 2.0 format was an internal preview and also remains supported. To convert an existing project, choose File → Create Resilient Compact Copy and keep a verified complete original or backup. Later edits in the converted copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
 
 ## Try the example to start
 
