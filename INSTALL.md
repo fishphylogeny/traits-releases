@@ -12,7 +12,7 @@
 
 ## Project format compatibility
 
-The upcoming Traits 2026.2 (build 253) is not yet available for download. **Project compatibility:** Traits 2026.1 (build 252) and earlier Traits betas do not open projects converted to the new compact project format (container version 2). Traits 2026.2 can still open existing legacy-format projects. Use **File → Update Project as Copy** to convert a project without overwriting its original; keep the complete legacy-format original or verified backup if you need to return to an older version. Edits made later to the compact copy are not included in that retained legacy backup. The `.sysproject` extension alone does not identify the format, and changing a filename does not convert it.
+The upcoming Traits 2026.2 (build 255) is not yet available for download. **Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and the earlier 2026.2 test builds 253 and 254 cannot open projects created or upgraded to the new resilient compact format (container 2.1.1). Build 255 continues to read and write existing legacy and earlier compact formats. Upgrading is an explicit, separate-copy operation; retain the original or a verified complete backup if you need to return to an older version. Later edits in the upgraded copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
 
 ## Try the example to start
 
