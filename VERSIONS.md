@@ -6,16 +6,16 @@ To reproduce an analysis, use the version and build in **Traits → About Traits
 
 ## Upcoming release candidate
 
-### Traits 2026.2 (build 253)
+### Traits 2026.2 (build 255)
 
 | Item | Details |
 | --- | --- |
-| Status | Candidate; distribution signing and notarization not complete; not yet available to download. |
-| Notes | [Release-candidate notes](CHANGELOG.md#traits-20262-build-253-release-candidate) |
+| Status | Local qualification complete; distribution signing, notarization, and exact signed-build qualification pending; not available to download. |
+| Notes | [Release-candidate notes](CHANGELOG.md#traits-20262-build-255-release-candidate) |
 | Requirements | Apple silicon only, macOS 14 Sonoma or later. Intel Macs are unsupported. |
-| Project formats | Read existing legacy projects; optionally update as a copy to compact container version 2. |
+| Project formats | Read/write existing legacy and compact projects; opt-in separate copy to resilient container 2.1.1. |
 
-**Project compatibility:** Traits 2026.1 (build 252) and earlier Traits betas do not open projects converted to the new compact project format (container version 2). Traits 2026.2 can still open existing legacy-format projects. Use **File → Update Project as Copy** to convert a project without overwriting its original; keep the complete legacy-format original or verified backup if you need to return to an older version. Edits made later to the compact copy are not included in that retained legacy backup. The `.sysproject` extension alone does not identify the format, and changing a filename does not convert it.
+**Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and the earlier 2026.2 test builds 253 and 254 cannot open projects created or upgraded to the new resilient compact format (container 2.1.1). Build 255 continues to read and write existing legacy and earlier compact formats. Upgrading is an explicit, separate-copy operation; retain the original or a verified complete backup if you need to return to an older version. Later edits in the upgraded copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
 
 The released 2026.1 installer and checksum below remain unchanged until a new signed and notarized build is published.
 
