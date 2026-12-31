@@ -2,14 +2,15 @@
 
 [Traits README](README.md) · [Version history](VERSIONS.md) · [All releases](https://github.com/fishphylogeny/traits-releases/releases)
 
-## Traits 2026.2 (build 253) release candidate
+## Traits 2026.2 (build 255) release candidate
 
-**Not yet released.** The current public download is still 2026.1 (build 252).
+**Not yet released.** Build 255 has passed local qualification; distribution signing, notarization, and exact signed-build qualification are pending. The current public download is still 2026.1 (build 252).
 
-- **Compact projects.** An explicit update-as-copy workflow introduces a more compact on-disk project container while retaining scientific data, evidence, and project history. The original project and a verified complete legacy backup provide a way back to an older version.
+- **Resilient compact projects (opt-in).** The separate-copy workflow reduces repeated-save growth while retaining scientific data, evidence, and full project history. Two separately stored, verified sets of native and scientific data support repair into a separate verified copy when one set is damaged. Keep external backups: this is not protection against loss of the entire project or disk.
+- **Storage and performance.** The initial resilient copy can be larger than the original because it retains redundant recovery data. Subsequent small edits add much less data, but project size is not capped. Large migrations, saves, and history operations can still take time and substantial memory.
 - **Project integrity.** The new project format preserves historical checkpoints and independent NEXUS backups of representable data. Cancellation, crash recovery, and safe refusal of unsupported file formats were tested on disposable projects.
 
-**Project compatibility:** Traits 2026.1 (build 252) and earlier Traits betas do not open projects converted to the new compact project format (container version 2). Traits 2026.2 can still open existing legacy-format projects. Use **File → Update Project as Copy** to convert a project without overwriting its original; keep the complete legacy-format original or verified backup if you need to return to an older version. Edits made later to the compact copy are not included in that retained legacy backup. The `.sysproject` extension alone does not identify the format, and changing a filename does not convert it.
+**Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and the earlier 2026.2 test builds 253 and 254 cannot open projects created or upgraded to the new resilient compact format (container 2.1.1). Build 255 continues to read and write existing legacy and earlier compact formats. Upgrading is an explicit, separate-copy operation; retain the original or a verified complete backup if you need to return to an older version. Later edits in the upgraded copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
 
 ## Traits 2026.1 (build 252)
 
