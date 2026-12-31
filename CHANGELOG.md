@@ -9,7 +9,7 @@
 - **Compact projects.** An explicit update-as-copy workflow introduces a more compact on-disk project container while retaining scientific data, evidence, and project history. The original project and a verified complete legacy backup provide a way back to an older version.
 - **Project integrity.** The new project format preserves historical checkpoints and independent NEXUS backups of representable data. Cancellation, crash recovery, and safe refusal of unsupported file formats were tested on disposable projects.
 
-**Project compatibility:** Traits 2026.1 (build 252) and earlier Traits betas do not open projects converted to the new compact project format (container version 2). Traits 2026.2 can still open existing legacy-format projects. Use **File → Update Project as Copy** to convert a project without overwriting its original; keep the complete legacy-format original or verified backup if you need to return to an older version. The `.sysproject` extension alone does not identify the format, and changing a filename does not convert it.
+**Project compatibility:** Traits 2026.1 (build 252) and earlier Traits betas do not open projects converted to the new compact project format (container version 2). Traits 2026.2 can still open existing legacy-format projects. Use **File → Update Project as Copy** to convert a project without overwriting its original; keep the complete legacy-format original or verified backup if you need to return to an older version. Edits made later to the compact copy are not included in that retained legacy backup. The `.sysproject` extension alone does not identify the format, and changing a filename does not convert it.
 
 ## Traits 2026.1 (build 252)
 
