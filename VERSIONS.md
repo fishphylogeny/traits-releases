@@ -10,7 +10,7 @@ To reproduce an analysis, use the version and build in **Traits → About Traits
 
 | Item | Details |
 | --- | --- |
-| Status | Locally qualified unsigned candidate with bounded matrix/checkpoint and checked concurrent ordinary-save improvements. Format and scientific compatibility unchanged. Signing, notarization, clean-account and exact signed-build qualification pending; not available to download. |
+| Status | Documentation and build-metadata-only candidate following locally qualified notarized build 263. Format and scientific compatibility unchanged. Signing, notarization and targeted exact-artifact distribution testing pending; not available to download. Separate clean-account and 8 GB hardware tests remain unverified. |
 | Notes | [Release-candidate notes](CHANGELOG.md#traits-20271-build-264-release-candidate) |
 | Requirements | Apple silicon only, macOS 14 Sonoma or later. Intel Macs are unsupported. |
 | Project formats | New projects default to 2.1.1; existing 1.0 or internal preview 2.0 projects retain their format unless explicitly converted. |
