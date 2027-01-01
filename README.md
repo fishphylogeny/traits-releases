@@ -4,7 +4,7 @@
 
 Score a morphological matrix, follow a character across a phylogeny, and see the specimen or publication behind a score. Traits keeps those connections in one local project.
 
-**2026.1 · Build 252** &nbsp; · &nbsp; **Apple silicon only** &nbsp; · &nbsp; **macOS 14 Sonoma or later**
+**2027.1 · Build 264** &nbsp; · &nbsp; **Apple silicon only** &nbsp; · &nbsp; **macOS 14 Sonoma or later**
 
 Intel Macs are unsupported.
 
@@ -12,11 +12,11 @@ Intel Macs are unsupported.
 
 > Download only **Traits-macOS-arm64.zip** to install Traits. GitHub labels its automatic ZIP and tar.gz archives “Source code.” They contain only release documentation, screenshots, and the app icon. The Traits application source code is private and is not distributed.
 
-[Released 27 December 2026](https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build252) · Signed and notarized · 34.6 MB · [Verify the download](VERSIONS.md#traits-20261-build-252)
+[Released 1 January 2027](https://github.com/fishphylogeny/traits-releases/releases/tag/v2027.1-build264) · Signed and notarized · 35.3 MB · [Verify the download](VERSIONS.md#traits-20271-build-264)
 
-[Getting started](INSTALL.md#try-the-example-to-start) · [What’s new](CHANGELOG.md#traits-20261-build-252) · [Version history](VERSIONS.md) · [Cite Traits](#cite-traits)
+[Getting started](INSTALL.md#try-the-example-to-start) · [What’s new](CHANGELOG.md#traits-20271-build-264) · [Version history](VERSIONS.md) · [Cite Traits](#cite-traits)
 
-> **Upcoming: Traits 2027.1 · Build 264 (unreleased candidate; signing and notarized qualification pending).** Traits 2026.1 (build 252), earlier Traits betas, and internal 2026.2 test builds 253 and 254 cannot open projects in the new resilient compact format (container 2.1.1). Newly created projects in build 264 save in 2.1.1 by default. Existing public legacy 1.0 projects retain their format on ordinary Save and Save As; the earlier compact 2.0 format was an internal preview and also remains supported. For an existing project, use File → Create Resilient Compact Copy (recommended, 2.1.1) and keep a verified complete original or backup. The retained File → Update Project as Copy command creates an older internal-preview 2.0 copy from a saved legacy project; it is not the recommended resilient upgrade. Later edits in the converted copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it. See [the 2027.1 release-candidate notes](CHANGELOG.md#traits-20271-build-264-release-candidate). The download above remains the released 2026.1 build until 2027.1 is published.
+> **Important project-format compatibility (Traits 2027.1).** Traits 2026.1 (build 252), earlier Traits betas, and internal 2026.2 test builds 253 and 254 cannot open projects in the new resilient compact format (container 2.1.1). Newly created projects in build 264 save in 2.1.1 by default. Existing public legacy 1.0 projects retain their format on ordinary Save and Save As; the earlier compact 2.0 format was an internal preview and also remains supported. For an existing project, use File → Create Resilient Compact Copy (recommended, 2.1.1) and keep a verified complete original or backup. The retained File → Update Project as Copy command creates an older internal-preview 2.0 copy from a saved legacy project; it is not the recommended resilient upgrade. Later edits in the converted copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it. See [the 2027.1 release notes](CHANGELOG.md#traits-20271-build-264). The previous [2026.1 installer](VERSIONS.md#traits-20261-build-252) remains available.
 
 ## Why did we create Traits?
 
@@ -57,7 +57,7 @@ Select any screenshot for the full-size view.
 
 If you find Traits useful in your research, please cite the version you used.
 
-> Smith, W. L., and M. G. Girard. 2026. *Traits* (version 2026.1) [software]. Lawrence, Kansas, USA. <https://github.com/fishphylogeny/traits-releases>
+> Smith, W. L., and M. G. Girard. 2027. *Traits* (version 2027.1, build 264) [software]. Lawrence, Kansas, USA. <https://github.com/fishphylogeny/traits-releases/releases/tag/v2027.1-build264>
 
 See [Version history](VERSIONS.md) for archived builds.
 

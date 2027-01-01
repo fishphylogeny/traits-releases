@@ -2,7 +2,7 @@
 
 [Traits README](README.md) · [Version history](VERSIONS.md)
 
-**[Traits 2026.1, build 252](https://github.com/fishphylogeny/traits-releases/releases/tag/v2026.1-build252)** requires an Apple silicon Mac running macOS 14 Sonoma or later.
+**[Traits 2027.1, build 264](https://github.com/fishphylogeny/traits-releases/releases/tag/v2027.1-build264)** requires an Apple silicon Mac running macOS 14 Sonoma or later.
 
 ## Install the app
 
@@ -12,7 +12,7 @@
 
 ## Project format compatibility
 
-The upcoming Traits 2027.1 (build 264) is not yet available for download; it is a documentation and build metadata update of locally qualified signed build 263, with the exact new signed artifact and targeted distribution test pending. **Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and internal 2026.2 test builds 253 and 254 cannot open projects in the new resilient compact format (container 2.1.1). Newly created projects in build 264 save in 2.1.1 by default. Existing public legacy 1.0 projects retain their format on ordinary Save and Save As; the earlier compact 2.0 format was an internal preview and also remains supported. For an existing project, use File → Create Resilient Compact Copy (recommended, 2.1.1) and keep a verified complete original or backup. The retained File → Update Project as Copy command creates an older internal-preview 2.0 copy from a saved legacy project; it is not the recommended resilient upgrade. Later edits in the converted copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
+**Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and internal 2026.2 test builds 253 and 254 cannot open projects in the new resilient compact format (container 2.1.1). Newly created projects in build 264 save in 2.1.1 by default. Existing public legacy 1.0 projects retain their format on ordinary Save and Save As; the earlier compact 2.0 format was an internal preview and also remains supported. For an existing project, use File → Create Resilient Compact Copy (recommended, 2.1.1) and keep a verified complete original or backup. The retained File → Update Project as Copy command creates an older internal-preview 2.0 copy from a saved legacy project; it is not the recommended resilient upgrade. Later edits in the converted copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
 
 ## Try the example to start
 
