@@ -6,16 +6,16 @@ To reproduce an analysis, use the version and build in **Traits → About Traits
 
 ## Upcoming release candidate
 
-### Traits 2026.2 (build 260)
+### Traits 2027.1 (build 261)
 
 | Item | Details |
 | --- | --- |
-| Status | Local regression, independent performance review and cross-app qualification complete; signing, notarization, clean-account and exact signed-build qualification pending; not available to download. |
-| Notes | [Release-candidate notes](CHANGELOG.md#traits-20262-build-260-release-candidate) |
+| Status | Version-only update of locally qualified, unreleased 2026.2 build 260. Signing, notarization, clean-account and exact signed-build qualification pending; not available to download. |
+| Notes | [Release-candidate notes](CHANGELOG.md#traits-20271-build-261-release-candidate) |
 | Requirements | Apple silicon only, macOS 14 Sonoma or later. Intel Macs are unsupported. |
 | Project formats | New projects default to 2.1.1; existing 1.0 or internal preview 2.0 projects retain their format unless explicitly converted. |
 
-**Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and internal 2026.2 test builds 253 and 254 cannot open projects in the new resilient compact format (container 2.1.1). Newly created projects in build 260 save in 2.1.1 by default. Existing public legacy 1.0 projects retain their format on ordinary Save and Save As; the earlier compact 2.0 format was an internal preview and also remains supported. To convert an existing project, choose File → Create Resilient Compact Copy and keep a verified complete original or backup. Later edits in the converted copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
+**Project compatibility:** Traits 2026.1 (build 252), earlier Traits betas, and internal 2026.2 test builds 253 and 254 cannot open projects in the new resilient compact format (container 2.1.1). Newly created projects in build 261 save in 2.1.1 by default. Existing public legacy 1.0 projects retain their format on ordinary Save and Save As; the earlier compact 2.0 format was an internal preview and also remains supported. To convert an existing project, choose File → Create Resilient Compact Copy and keep a verified complete original or backup. Later edits in the converted copy are not included in the retained original. The `.sysproject` extension alone does not identify the format, and renaming a file does not convert it.
 
 The released 2026.1 installer and checksum below remain unchanged until a new signed and notarized build is published.
 
